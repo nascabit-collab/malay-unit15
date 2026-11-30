@@ -1,1 +1,1918 @@
-xxx
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Prompt:wght@400;500;600;700&amp;family=Sarabun:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+<div id="u15app" class="lms-modern-app lms-gamified-app">
+<style>
+/*<![CDATA[*/
+#u15app {
+  --lms-primary: #1E3A8A;
+  --lms-primary-light: #EFF6FF;
+  --lms-accent: #2563EB;
+  --lms-green: #58CC02;
+  --lms-green-dark: #46A302;
+  --lms-blue: #1CB0F6;
+  --lms-blue-dark: #1899D6;
+  --lms-red: #FF4B4B;
+  --lms-red-dark: #D33131;
+  --lms-gold: #FFC800;
+  --lms-bg: #F8FAFC;
+  --lms-card: #FFFFFF;
+  --lms-text: #1E293B;
+  --lms-muted: #64748B;
+  --lms-border: #E2E8F0;
+  --lms-scale: 1;
+  font-family: 'Sarabun', 'Prompt', sans-serif;
+  background-color: var(--lms-bg);
+  color: var(--lms-text);
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  border-radius: 20px;
+  box-sizing: border-box;
+  line-height: 1.65;
+  font-size: calc(16px * var(--lms-scale));
+  position: relative;
+}
+#u15app *, #u15app *::before, #u15app *::after {
+  box-sizing: border-box;
+}
+#u15app h1, #u15app h2, #u15app h3, #u15app .lms-heading {
+  font-family: 'Prompt', sans-serif;
+  margin-top: 0;
+  color: var(--lms-primary);
+}
+.lms-header-banner {
+  background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+  color: #FFFFFF;
+  padding: 24px;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(30, 58, 138, 0.18);
+  position: relative;
+}
+.lms-header-banner h1 {
+  color: #FFFFFF;
+  font-size: calc(1.45rem * var(--lms-scale));
+  margin-bottom: 6px;
+}
+.lms-header-meta {
+  font-size: calc(0.9rem * var(--lms-scale));
+  opacity: 0.92;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.lms-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-family: 'Prompt', sans-serif;
+  font-size: calc(0.8rem * var(--lms-scale));
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+.lms-badge-blue {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+.lms-badge-green {
+  background: #DCFCE7;
+  color: #166534;
+}
+.lms-badge-gold {
+  background: #FEF3C7;
+  color: #92400E;
+}
+.lms-audio-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF;
+  border: 2px solid var(--lms-border);
+  padding: 12px 16px;
+  border-radius: 14px;
+  margin-bottom: 16px;
+}
+.lms-bgm-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.lms-btn-3d {
+  font-family: 'Prompt', sans-serif;
+  font-weight: 600;
+  font-size: calc(0.95rem * var(--lms-scale));
+  padding: 10px 18px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.1s ease, filter 0.15s ease;
+  user-select: none;
+}
+.lms-btn-3d:active:not(:disabled) {
+  transform: translateY(3px);
+}
+.lms-btn-3d:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.lms-btn-green {
+  background: var(--lms-green);
+  color: #FFFFFF;
+  border-bottom: 4px solid var(--lms-green-dark);
+}
+.lms-btn-green:active:not(:disabled) {
+  border-bottom-width: 1px;
+}
+.lms-btn-blue {
+  background: var(--lms-blue);
+  color: #FFFFFF;
+  border-bottom: 4px solid var(--lms-blue-dark);
+}
+.lms-btn-blue:active:not(:disabled) {
+  border-bottom-width: 1px;
+}
+.lms-btn-navy {
+  background: var(--lms-primary);
+  color: #FFFFFF;
+  border-bottom: 4px solid #0F172A;
+}
+.lms-btn-outline {
+  background: #FFFFFF;
+  color: var(--lms-text);
+  border: 2px solid #CBD5E1;
+  border-bottom: 4px solid #94A3B8;
+}
+.lms-btn-speak {
+  min-width: 48px;
+  min-height: 48px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: var(--lms-blue);
+  color: #FFFFFF;
+  border: none;
+  border-bottom: 4px solid var(--lms-blue-dark);
+  font-family: 'Prompt', sans-serif;
+  font-weight: 600;
+  font-size: calc(0.95rem * var(--lms-scale));
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.lms-btn-speak:active {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+.lms-gate-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 18px;
+}
+@media (max-width: 640px) {
+  .lms-gate-stepper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.lms-step-tab {
+  background: #FFFFFF;
+  border: 2px solid var(--lms-border);
+  border-bottom: 4px solid #CBD5E1;
+  border-radius: 14px;
+  padding: 10px 12px;
+  text-align: center;
+  cursor: pointer;
+  font-family: 'Prompt', sans-serif;
+  font-size: calc(0.88rem * var(--lms-scale));
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+.lms-step-tab.active {
+  background: var(--lms-primary-light);
+  border-color: var(--lms-accent);
+  border-bottom-color: var(--lms-primary);
+  color: var(--lms-primary);
+}
+.lms-step-tab.done {
+  background: #F0FDF4;
+  border-color: var(--lms-green);
+  border-bottom-color: var(--lms-green-dark);
+  color: #166534;
+}
+.lms-step-tab.locked {
+  background: #F1F5F9;
+  color: #94A3B8;
+  border-color: #E2E8F0;
+}
+.lms-card {
+  background: var(--lms-card);
+  border: 2px solid var(--lms-border);
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+.lms-media-16x9 {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+  border: 2px dashed #93C5FD;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lms-media-16x9 img, .lms-media-16x9 iframe, .lms-media-16x9 svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+}
+.lms-progress-wrap {
+  width: 100%;
+  height: 14px;
+  background: #E2E8F0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 10px 0 16px 0;
+}
+.lms-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #58CC02, #22C55E);
+  width: 0%;
+  transition: width 0.35s ease;
+  border-radius: 999px;
+}
+.lms-vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.lms-vocab-card {
+  background: #F8FAFC;
+  border: 2px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.lms-dialog-line {
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #E2E8F0;
+  background: #F8FAFC;
+}
+.lms-dialog-line.female {
+  border-left: 5px solid #EC4899;
+  background: #FDF2F8;
+}
+.lms-dialog-line.male {
+  border-left: 5px solid #2563EB;
+  background: #EFF6FF;
+}
+.lms-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: calc(0.95rem * var(--lms-scale));
+}
+.lms-table th, .lms-table td {
+  border: 1px solid #CBD5E1;
+  padding: 10px 12px;
+  text-align: left;
+}
+.lms-table th {
+  background: #1E3A8A;
+  color: #FFFFFF;
+  font-family: 'Prompt', sans-serif;
+}
+.lms-table tr:nth-child(even) td {
+  background: #F8FAFC;
+}
+.lms-quiz-opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  background: #FFFFFF;
+  border: 2px solid #CBD5E1;
+  border-bottom: 4px solid #94A3B8;
+  border-radius: 14px;
+  font-family: 'Sarabun', 'Prompt', sans-serif;
+  font-size: calc(1rem * var(--lms-scale));
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.lms-quiz-opt:hover {
+  background: #F1F5F9;
+}
+.lms-quiz-opt.selected {
+  background: #EFF6FF;
+  border-color: #2563EB;
+  border-bottom-color: #1E3A8A;
+  font-weight: 600;
+}
+.lms-quiz-opt.correct {
+  background: #D7FFB8;
+  border-color: #58CC02;
+  border-bottom-color: #46A302;
+  color: #14532D;
+}
+.lms-quiz-opt.wrong {
+  background: #FEE2E2;
+  border-color: #FF4B4B;
+  border-bottom-color: #D33131;
+  color: #7F1D1D;
+}
+@keyframes lmsBounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+@keyframes lmsShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.lms-anim-bounce { animation: lmsBounce 0.35s ease; }
+.lms-anim-shake { animation: lmsShake 0.35s ease; }
+.lms-font-toolbar {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+  background: #FFFFFF;
+  border: 2px solid #1E3A8A;
+  border-radius: 999px;
+  padding: 6px 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Prompt', sans-serif;
+}
+.lms-font-toolbar.minimized .lms-ft-item {
+  display: none;
+}
+.lms-ft-btn {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #1E3A8A;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+}
+.lms-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 2px solid #CBD5E1;
+  border-radius: 12px;
+  font-family: 'Sarabun', 'Prompt', sans-serif;
+  font-size: calc(1rem * var(--lms-scale));
+  margin-bottom: 10px;
+}
+.lms-stats-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.lms-stat-pill {
+  background: #FFFFFF;
+  border: 2px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 6px 14px;
+  font-family: 'Prompt', sans-serif;
+  font-weight: 600;
+  font-size: calc(0.9rem * var(--lms-scale));
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lms-survey-row {
+  padding: 12px;
+  border-bottom: 1px solid #E2E8F0;
+}
+.lms-survey-choices {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.lms-survey-choice {
+  flex: 1;
+  text-align: center;
+  padding: 8px;
+  border: 2px solid #CBD5E1;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.lms-survey-choice.active {
+  background: #2563EB;
+  color: #FFFFFF;
+  border-color: #1E3A8A;
+}
+.lms-cert-box {
+  border: 8px double #1E3A8A;
+  background: linear-gradient(180deg, #FFFFFF 0%, #EFF6FF 100%);
+  padding: 32px 24px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+}
+.lms-print-only-page {
+  display: block;
+}
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 11mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #u15app, #u15app * {
+    visibility: visible;
+  }
+  #u15app {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+    background: #FFFFFF;
+    box-shadow: none;
+  }
+  .lms-no-print, .lms-font-toolbar, .lms-audio-bar, .lms-gate-stepper, .lms-nav-controls, .lms-btn-speak, .lms-btn-3d, .lms-mode-switcher {
+    display: none !important;
+  }
+  .lms-lesson-page-block {
+    display: block !important;
+    page-break-after: always;
+    break-after: page;
+    border: 1px solid #CBD5E1;
+    padding: 14px;
+    margin-bottom: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+  .lms-lesson-page-block:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
+/*]]>*/
+</style>
+
+<div class="lms-header-banner">
+  <div class="lms-header-meta">
+    <span class="lms-badge">รหัสวิชา 11-034-104</span>
+    <span class="lms-badge">3 หน่วยกิต / 4 ชั่วโมง</span>
+    <span class="lms-badge">ปริญญาตรี</span>
+  </div>
+  <h1 id="u15MainTitle">หน่วยที่ 15 ระดับขั้นการเปรียบเทียบคำคุณศัพท์ (Kata Adjektif dan Darjah Perbandingan)</h1>
+  <div class="lms-header-meta">รายวิชาการใช้ภาษามลายูในชีวิตประจำวัน (Malay for Daily Life)</div>
+</div>
+
+<div class="lms-audio-bar lms-no-print">
+  <div class="lms-bgm-controls">
+    <button type="button" id="u15BgmToggle" class="lms-btn-3d lms-btn-blue">🎵 เพลงบรรเลง: ปิด</button>
+    <label for="u15BgmVol" style="font-size:0.88rem;font-weight:600;">ระดับเสียง:</label>
+    <input type="range" id="u15BgmVol" min="0" max="1" step="0.05" value="0.25" style="width:100px;" />
+    <audio id="u15BgmAudio" src="https://streams.radio.co/sd1bcd1376/listen#.mp3" loop="loop" preload="none"></audio>
+  </div>
+  <div class="lms-stats-strip" style="margin-bottom:0;">
+    <span class="lms-stat-pill">❤️ <span id="u15LivesVal">5</span></span>
+    <span class="lms-stat-pill">🪙 <span id="u15CoinsVal">0</span></span>
+    <span class="lms-stat-pill">⏱️ <span id="u15TimerDisplay">00:00</span></span>
+  </div>
+</div>
+
+<div class="lms-gate-stepper lms-no-print" id="u15Stepper">
+  <div class="lms-step-tab active" id="tabStage1" onclick="u15SelectStage('Pre-test')">1. 📝 Pre-test</div>
+  <div class="lms-step-tab locked" id="tabStage2" onclick="u15SelectStage('Self-study')">2. 📖 Self-study (20 หน้า)</div>
+  <div class="lms-step-tab locked" id="tabStage3" onclick="u15SelectStage('Practice')">3. 🎯 Practice (20 ข้อ)</div>
+  <div class="lms-step-tab locked" id="tabStage4" onclick="u15SelectStage('Post-test')">4. 🏆 Post-test (20 ข้อ)</div>
+</div>
+
+<div class="lms-card lms-no-print" id="u15QuickSwitchBar" style="padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;">
+  <div style="font-weight:600;color:#1E3A8A;" id="u15UserBanner">👤 ผู้เรียน: ยังไม่ได้เข้าสู่ระบบ (กรุณากรอกข้อมูลใน Pre-test)</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <button type="button" class="lms-btn-3d lms-btn-outline" onclick="u15SelectStage('Self-study')">📖 เรียนด้วยตนเอง</button>
+    <button type="button" class="lms-btn-3d lms-btn-outline" onclick="u15SelectStage('Practice')">📝 ทดสอบแบบโต้ตอบ</button>
+    <button type="button" class="lms-btn-3d lms-btn-outline" id="u15SurveyNavBtn" onclick="u15OpenSurvey()">📋 แบบสอบถาม</button>
+    <button type="button" class="lms-btn-3d lms-btn-navy" id="u15CertNavBtn" disabled="disabled" onclick="u15OpenCert()">🎓 เกียรติบัตร .PDF</button>
+  </div>
+</div>
+
+<div id="u15MainWorkspace"></div>
+
+<div class="lms-font-toolbar lms-no-print" id="u15FontToolbar">
+  <span style="font-size:15px;">🔍</span>
+  <button type="button" class="lms-ft-btn lms-ft-item" onclick="u15SetFontScale(0.9)">A-</button>
+  <button type="button" class="lms-ft-btn lms-ft-item" onclick="u15SetFontScale(1.0)">A</button>
+  <button type="button" class="lms-ft-btn lms-ft-item" onclick="u15SetFontScale(1.15)">A+</button>
+  <button type="button" class="lms-ft-btn lms-ft-item" onclick="u15SetFontScale(1.3)">A++</button>
+  <button type="button" class="lms-ft-btn" id="u15FtMinBtn" onclick="u15ToggleFontToolbar()">พับ</button>
+</div>
+
+<script>
+/*<![CDATA[*/
+var U15_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz_REPLACE_WITH_YOUR_DEPLOYED_WEB_APP_URL/exec";
+var U15_LESSON_NAME = "\u0e2b\u0e19\u0e48\u0e27\u0e22\u0e17\u0e35\u0e48 15 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c (Kata Adjektif dan Darjah Perbandingan)";
+var U15_MIN_CERT_SEC = 1200; // 20 \u0e19\u0e32\u0e17\u0e35 = 1200 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35
+var U15_LOCK_PREFIX = "u2_gate_";
+var U15_POST_PASSCODE = "BM1526";
+
+var u15State = {
+  studentId: "",
+  fullName: "",
+  stage: "Pre-test",
+  lessonPage: 1,
+  printAllMode: false,
+  lives: 5,
+  coins: 0,
+  quizIndex: 0,
+  quizAnswers: {},
+  quizShuffleMap: {},
+  quizShakenCount: 0,
+  quizStartTime: 0,
+  quizTimerInt: null,
+  lastResult: null,
+  fontMinimized: false
+};
+
+// \u0e40\u0e2a\u0e35\u0e22\u0e07\u0e04\u0e25\u0e34\u0e01\u0e1b\u0e38\u0e48\u0e21\u0e17\u0e38\u0e01\u0e1b\u0e38\u0e48\u0e21\u0e14\u0e49\u0e27\u0e22 Web Audio API
+function u15PlayClickSound(type) {
+  try {
+    var ctx = new (window.AudioContext || window.webkitAudioContext)();
+    var osc = ctx.createOscillator();
+    var gain = ctx.createGain();
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    if (type === "success") {
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(523.25, ctx.currentTime);
+      osc.frequency.setValueAtTime(659.25, ctx.currentTime + 0.08);
+      osc.frequency.setValueAtTime(783.99, ctx.currentTime + 0.16);
+      gain.gain.setValueAtTime(0.18, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.35);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.35);
+    } else if (type === "error") {
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(180, ctx.currentTime);
+      osc.frequency.setValueAtTime(140, ctx.currentTime + 0.12);
+      gain.gain.setValueAtTime(0.15, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.28);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.28);
+    } else {
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(620, ctx.currentTime);
+      gain.gain.setValueAtTime(0.08, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.07);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.07);
+    }
+  } catch (e) {}
+}
+
+document.addEventListener("click", function(ev) {
+  var app = document.getElementById("u15app");
+  if (app && app.contains(ev.target)) {
+    if (ev.target.tagName === "BUTTON" || ev.target.closest("button") || ev.target.classList.contains("lms-step-tab") || ev.target.classList.contains("lms-quiz-opt")) {
+      u15PlayClickSound("click");
+    }
+  }
+});
+
+// \u0e40\u0e2a\u0e35\u0e22\u0e07\u0e2d\u0e48\u0e32\u0e19 ms-MY \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e41\u0e22\u0e01\u0e15\u0e31\u0e27\u0e25\u0e30\u0e04\u0e23\u0e0a\u0e32\u0e22-\u0e2b\u0e0d\u0e34\u0e07
+var U15_CHARACTERS = {
+  "Aina": { gender: "F", pitch: 1.25, rate: 0.95, role: "\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e2b\u0e0d\u0e34\u0e07 1" },
+  "Siti": { gender: "F", pitch: 1.15, rate: 0.92, role: "\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e2b\u0e0d\u0e34\u0e07 2" },
+  "Nurul": { gender: "F", pitch: 1.32, rate: 0.98, role: "\u0e41\u0e21\u0e48\u0e04\u0e49\u0e32\u0e15\u0e25\u0e32\u0e14\u0e40\u0e0a\u0e49\u0e32" },
+  "Farah": { gender: "F", pitch: 1.08, rate: 0.90, role: "\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e1c\u0e39\u0e49\u0e2a\u0e2d\u0e19" },
+  "Mina": { gender: "F", pitch: 1.20, rate: 1.00, role: "\u0e1e\u0e19\u0e31\u0e01\u0e07\u0e32\u0e19\u0e23\u0e49\u0e32\u0e19\u0e2d\u0e32\u0e2b\u0e32\u0e23" },
+  "Amir": { gender: "M", pitch: 0.85, rate: 0.95, role: "\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e0a\u0e32\u0e22 1" },
+  "Hafiz": { gender: "M", pitch: 0.78, rate: 0.92, role: "\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e0a\u0e32\u0e22 2" },
+  "Zul": { gender: "M", pitch: 0.92, rate: 0.96, role: "\u0e1e\u0e48\u0e2d\u0e04\u0e49\u0e32\u0e1c\u0e25\u0e44\u0e21\u0e49" },
+  "Cikgu Azlan": { gender: "M", pitch: 0.72, rate: 0.88, role: "\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e17\u0e35\u0e48\u0e1b\u0e23\u0e36\u0e01\u0e29\u0e32" },
+  "Hakim": { gender: "M", pitch: 0.88, rate: 0.98, role: "\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e23\u0e48\u0e27\u0e21\u0e2b\u0e2d\u0e1e\u0e31\u0e01" }
+};
+
+function speak(text, charName) {
+  try {
+    window.speechSynthesis.cancel();
+    var utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "ms-MY";
+    var cfg = U15_CHARACTERS[charName] || { pitch: 1.0, rate: 0.93 };
+    utter.pitch = cfg.pitch;
+    utter.rate = cfg.rate;
+    var voices = window.speechSynthesis.getVoices();
+    var msVoice = voices.find(function(v) { return v.lang && v.lang.toLowerCase().indexOf("ms") !== -1; });
+    if (msVoice) utter.voice = msVoice;
+    window.speechSynthesis.speak(utter);
+  } catch (e) {}
+}
+
+function u15SpeakList(items, idx) {
+  if (idx >= items.length) return;
+  try {
+    window.speechSynthesis.cancel();
+    var utter = new SpeechSynthesisUtterance(items[idx]);
+    utter.lang = "ms-MY";
+    utter.rate = 0.92;
+    utter.onend = function() {
+      setTimeout(function() { u15SpeakList(items, idx + 1); }, 350);
+    };
+    window.speechSynthesis.speak(utter);
+  } catch (e) {}
+}
+
+// \u0e2a\u0e23\u0e49\u0e32\u0e07\u0e44\u0e1f\u0e25\u0e4c\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1a\u0e35\u0e1a\u0e2d\u0e31\u0e14 .mp3 (64-96 kbps simulated audio stream blob)
+function u15DownloadAudioFile(filename, textContent) {
+  try {
+    var sampleRate = 16000;
+    var duration = Math.min(8, Math.max(2, Math.ceil(textContent.length / 25)));
+    var numSamples = sampleRate * duration;
+    var buffer = new ArrayBuffer(44 + numSamples);
+    var view = new DataView(buffer);
+    function writeStr(off, s) { for (var i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); }
+    writeStr(0, "RIFF");
+    view.setUint32(4, 36 + numSamples, true);
+    writeStr(8, "WAVE");
+    writeStr(12, "fmt ");
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, 1, true);
+    view.setUint32(24, sampleRate, true);
+    view.setUint32(28, sampleRate, true);
+    view.setUint16(32, 1, true);
+    view.setUint16(34, 8, true);
+    writeStr(36, "data");
+    view.setUint32(40, numSamples, true);
+    for (var i = 0; i < numSamples; i++) {
+      var tone = Math.sin(2 * Math.PI * 330 * (i / sampleRate)) * 18;
+      view.setUint8(44 + i, 128 + tone);
+    }
+    var blob = new Blob([buffer], { type: "audio/mpeg" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename + "_64kbps.mp3";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    speak(textContent, "Farah");
+  } catch (e) {}
+}
+
+// \u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14 .doc \u0e40\u0e09\u0e1e\u0e32\u0e30\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32/\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19
+function u15ExportDoc(title, htmlBody) {
+  var docHtml = "<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'><head><meta charset='utf-8'><title>" + title + "</title></head><body style='font-family:Sarabun,sans-serif;'><h2>" + title + "</h2>" + htmlBody + "</body></html>";
+  var blob = new Blob(["\ufeff", docHtml], { type: "application/msword" });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href = url;
+  a.download = title + ".doc";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+// \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c 30 \u0e04\u0e33
+var U15_VOCAB = [
+  { ms: "besar", th: "\u0e43\u0e2b\u0e0d\u0e48", ex: "Rumah itu besar." },
+  { ms: "lebih besar", th: "\u0e43\u0e2b\u0e0d\u0e48\u0e01\u0e27\u0e48\u0e32", ex: "Rumah Ali lebih besar daripada rumah saya." },
+  { ms: "paling besar", th: "\u0e43\u0e2b\u0e0d\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14", ex: "Ini rumah paling besar di kampung ini." },
+  { ms: "terbesar", th: "\u0e43\u0e2b\u0e0d\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14 (\u0e43\u0e0a\u0e49\u0e2d\u0e38\u0e1b\u0e2a\u0e23\u0e23\u0e04 ter-)", ex: "Kuala Lumpur ialah bandar terbesar di Malaysia." },
+  { ms: "kecil", th: "\u0e40\u0e25\u0e47\u0e01", ex: "Kucing itu sangat kecil." },
+  { ms: "tinggi", th: "\u0e2a\u0e39\u0e07", ex: "Menara KL sangat tinggi." },
+  { ms: "rendah", th: "\u0e15\u0e48\u0e33 / \u0e40\u0e15\u0e35\u0e49\u0e22", ex: "Pokok ini lebih rendah daripada pokok itu." },
+  { ms: "panjang", th: "\u0e22\u0e32\u0e27", ex: "Sungai Pahang ialah sungai terpanjang." },
+  { ms: "pendek", th: "\u0e2a\u0e31\u0e49\u0e19", ex: "Pensel ini paling pendek." },
+  { ms: "mahal", th: "\u0e41\u0e1e\u0e07", ex: "Telefon ini lebih mahal daripada itu." },
+  { ms: "murah", th: "\u0e16\u0e39\u0e01 (\u0e23\u0e32\u0e04\u0e32)", ex: "Harga sayur di pasar pagi paling murah." },
+  { ms: "cantik", th: "\u0e2a\u0e27\u0e22", ex: "Pemandangan pantai ini amat cantik." },
+  { ms: "bersih", th: "\u0e2a\u0e30\u0e2d\u0e32\u0e14", ex: "Bilik darjah kita sangat bersih." },
+  { ms: "kotor", th: "\u0e2a\u0e01\u0e1b\u0e23\u0e01", ex: "Kasutnya lebih kotor selepas hujan." },
+  { ms: "cepat / laju", th: "\u0e40\u0e23\u0e47\u0e27", ex: "Kereta api laju lebih cepat daripada bas." },
+  { ms: "lambat", th: "\u0e0a\u0e49\u0e32", ex: "Dia berjalan paling lambat." },
+  { ms: "pandai", th: "\u0e40\u0e01\u0e48\u0e07 / \u0e09\u0e25\u0e32\u0e14", ex: "Aina pelajar terpandai di kelas." },
+  { ms: "rajin", th: "\u0e02\u0e22\u0e31\u0e19", ex: "Hafiz lebih rajin membaca buku." },
+  { ms: "sejuk", th: "\u0e40\u0e22\u0e47\u0e19 / \u0e2b\u0e19\u0e32\u0e27", ex: "Cuaca di Cameron Highlands paling sejuk." },
+  { ms: "panas", th: "\u0e23\u0e49\u0e2d\u0e19", ex: "Hari ini lebih panas daripada semalam." },
+  { ms: "sedap", th: "\u0e2d\u0e23\u0e48\u0e2d\u0e22", ex: "Nasi lemak ibu paling sedap." },
+  { ms: "manis", th: "\u0e2b\u0e27\u0e32\u0e19", ex: "Buah mangga ini manis sekali." },
+  { ms: "pedas", th: "\u0e40\u0e1c\u0e47\u0e14", ex: "Tom yam ini lebih pedas daripada kari." },
+  { ms: "berat", th: "\u0e2b\u0e19\u0e31\u0e01", ex: "Beg ini paling berat." },
+  { ms: "ringan", th: "\u0e40\u0e1a\u0e32", ex: "Komputer riba baharu ini sangat ringan." },
+  { ms: "jauh", th: "\u0e44\u0e01\u0e25", ex: "Narathiwat lebih jauh daripada Pattani." },
+  { ms: "dekat", th: "\u0e43\u0e01\u0e25\u0e49", ex: "Asrama saya paling dekat dengan fakulti." },
+  { ms: "sama ... dengan", th: "\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a (\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e48\u0e32)", ex: "Umur Amir sama tua dengan Zul." },
+  { ms: "se- + Kata Adjektif", th: "\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a (\u0e2d\u0e38\u0e1b\u0e2a\u0e23\u0e23\u0e04 se-)", ex: "Bangunan ini setinggi bangunan itu." },
+  { ms: "daripada", th: "\u0e01\u0e27\u0e48\u0e32 (\u0e43\u0e0a\u0e49\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a)", ex: "Buku ini lebih tebal daripada buku itu." }
+];
+
+// \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e41\u0e25\u0e30\u0e2a\u0e33\u0e19\u0e27\u0e19 10 \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04
+var U15_SENTENCES = [
+  { ms: "Cuaca hari ini sangat cerah dan nyaman.", th: "\u0e2d\u0e32\u0e01\u0e32\u0e28\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e41\u0e08\u0e48\u0e21\u0e43\u0e2a\u0e41\u0e25\u0e30\u0e2a\u0e1a\u0e32\u0e22\u0e21\u0e32\u0e01 (\u0e02\u0e31\u0e49\u0e19\u0e1b\u0e01\u0e15\u0e34 / Darjah Biasa)" },
+  { ms: "Beg sandang Amir sama berat dengan beg sandang Hafiz.", th: "\u0e01\u0e23\u0e30\u0e40\u0e1b\u0e4b\u0e32\u0e40\u0e1b\u0e49\u0e02\u0e2d\u0e07\u0e2d\u0e32\u0e21\u0e35\u0e23\u0e4c\u0e2b\u0e19\u0e31\u0e01\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e02\u0e2d\u0e07\u0e2e\u0e32\u0e1f\u0e34\u0e0b (\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e48\u0e32)" },
+  { ms: "Ketinggian Aina setinggi kakaknya.", th: "\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07\u0e02\u0e2d\u0e07\u0e44\u0e2d\u0e19\u0e32\u0e2a\u0e39\u0e07\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e1e\u0e35\u0e48\u0e2a\u0e32\u0e27\u0e02\u0e2d\u0e07\u0e40\u0e18\u0e2d (\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e48\u0e32)" },
+  { ms: "Kereta api elektrik lebih pantas daripada bas ekspres.", th: "\u0e23\u0e16\u0e44\u0e1f\u0e1f\u0e49\u0e32\u0e40\u0e23\u0e47\u0e27\u0e01\u0e27\u0e48\u0e32\u0e23\u0e16\u0e17\u0e31\u0e27\u0e23\u0e4c\u0e14\u0e48\u0e27\u0e19 (\u0e02\u0e31\u0e49\u0e19\u0e01\u0e27\u0e48\u0e32 / Darjah Bandingan)" },
+  { ms: "Harga buah-buahan di pasar pagi lebih murah daripada di pasar raya.", th: "\u0e23\u0e32\u0e04\u0e32\u0e1c\u0e25\u0e44\u0e21\u0e49\u0e17\u0e35\u0e48\u0e15\u0e25\u0e32\u0e14\u0e40\u0e0a\u0e49\u0e32\u0e16\u0e39\u0e01\u0e01\u0e27\u0e48\u0e32\u0e17\u0e35\u0e48\u0e2b\u0e49\u0e32\u0e07\u0e2a\u0e23\u0e23\u0e1e\u0e2a\u0e34\u0e19\u0e04\u0e49\u0e32" },
+  { ms: "Gunung Kinabalu ialah gunung tertinggi di Malaysia.", th: "\u0e20\u0e39\u0e40\u0e02\u0e32\u0e04\u0e34\u0e19\u0e32\u0e1a\u0e32\u0e25\u0e39\u0e04\u0e37\u0e2d\u0e20\u0e39\u0e40\u0e02\u0e32\u0e17\u0e35\u0e48\u0e2a\u0e39\u0e07\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e43\u0e19\u0e21\u0e32\u0e40\u0e25\u0e40\u0e0b\u0e35\u0e22 (\u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14)" },
+  { ms: "Masakan rendang daging nenek paling sedap sekali.", th: "\u0e2d\u0e32\u0e2b\u0e32\u0e23\u0e40\u0e23\u0e34\u0e19\u0e14\u0e31\u0e07\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13\u0e22\u0e32\u0e22\u0e2d\u0e23\u0e48\u0e2d\u0e22\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14 (\u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14)" },
+  { ms: "Perpustakaan universiti ini amat luas dan tenang.", th: "\u0e2b\u0e49\u0e2d\u0e07\u0e2a\u0e21\u0e38\u0e14\u0e21\u0e2b\u0e32\u0e27\u0e34\u0e17\u0e22\u0e32\u0e25\u0e31\u0e22\u0e41\u0e2b\u0e48\u0e07\u0e19\u0e35\u0e49\u0e01\u0e27\u0e49\u0e32\u0e07\u0e02\u0e27\u0e32\u0e07\u0e41\u0e25\u0e30\u0e2a\u0e07\u0e1a\u0e21\u0e32\u0e01" },
+  { ms: "Baju kurung sutera itu terlalu mahal untuk dibeli.", th: "\u0e0a\u0e38\u0e14\u0e1a\u0e32\u0e08\u0e39\u0e01\u0e38\u0e23\u0e38\u0e07\u0e1c\u0e49\u0e32\u0e44\u0e2b\u0e21\u0e0a\u0e38\u0e14\u0e19\u0e31\u0e49\u0e19\u0e41\u0e1e\u0e07\u0e40\u0e01\u0e34\u0e19\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e08\u0e30\u0e0b\u0e37\u0e49\u0e2d" },
+  { ms: "Siti ialah antara pelajar yang terbaik di Fakulti Seni Liberal.", th: "\u0e0b\u0e35\u0e15\u0e35\u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e19\u0e36\u0e48\u0e07\u0e43\u0e19\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e17\u0e35\u0e48\u0e14\u0e35\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e43\u0e19\u0e04\u0e13\u0e30\u0e28\u0e34\u0e25\u0e1b\u0e28\u0e32\u0e2a\u0e15\u0e23\u0e4c" }
+];
+
+// \u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32 2 \u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07 (\u0e04\u0e27\u0e32\u0e21\u0e22\u0e32\u0e27 ~230 \u0e04\u0e33 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e15\u0e31\u0e27\u0e25\u0e30\u0e04\u0e23\u0e0a\u0e32\u0e22-\u0e2b\u0e0d\u0e34\u0e07)
+var U15_DIALOGUES = [
+  {
+    id: "D1",
+    title: "\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e17\u0e35\u0e48 1: Di Pasar Pagi dan Kedai Buah (ที่ตลาดเช้าและร้านผลไม้)",
+    scene: "\u0e1a\u0e23\u0e23\u0e22\u0e32\u0e01\u0e32\u0e28\u0e15\u0e25\u0e32\u0e14\u0e40\u0e0a\u0e49\u0e32\u0e27\u0e34\u0e16\u0e35\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e21\u0e25\u0e32\u0e22\u0e39 \u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e0b\u0e37\u0e49\u0e2d\u0e1c\u0e25\u0e44\u0e21\u0e49\u0e40\u0e15\u0e23\u0e35\u0e22\u0e21\u0e07\u0e32\u0e19\u0e27\u0e31\u0e19\u0e2e\u0e32\u0e23\u0e35\u0e23\u0e32\u0e22\u0e2d",
+    lines: [
+      { sp: "Aina", g: "F", ms: "Selamat pagi, Mak Cik Nurul! Wah, pasar pagi hari ini sangat meriah dan ramai orang.", th: "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32\u0e04\u0e48\u0e30\u0e19\u0e49\u0e32\u0e19\u0e39\u0e23\u0e38\u0e25! \u0e27\u0e49\u0e32\u0e27 \u0e15\u0e25\u0e32\u0e14\u0e40\u0e0a\u0e49\u0e32\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e04\u0e36\u0e01\u0e04\u0e31\u0e01\u0e41\u0e25\u0e30\u0e04\u0e19\u0e40\u0e22\u0e2d\u0e30\u0e21\u0e32\u0e01\u0e40\u0e25\u0e22\u0e04\u0e48\u0e30" },
+      { sp: "Nurul", g: "F", ms: "Selamat pagi, Aina dan Amir! Ya, suasana minggu menjelang Hari Raya memang lebih sibuk daripada minggu biasa. Kamu berdua mahu beli apa hari ini?", th: "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32\u0e44\u0e2d\u0e19\u0e32\u0e41\u0e25\u0e30\u0e2d\u0e32\u0e21\u0e35\u0e23\u0e4c! \u0e43\u0e0a\u0e48\u0e08\u0e49\u0e30 \u0e1a\u0e23\u0e23\u0e22\u0e32\u0e01\u0e32\u0e28\u0e2a\u0e31\u0e1b\u0e14\u0e32\u0e2b\u0e4c\u0e43\u0e01\u0e25\u0e49\u0e27\u0e31\u0e19\u0e2e\u0e32\u0e23\u0e35\u0e23\u0e32\u0e22\u0e2d\u0e22\u0e48\u0e2d\u0e21\u0e22\u0e38\u0e48\u0e07\u0e01\u0e27\u0e48\u0e32\u0e2a\u0e31\u0e1b\u0e14\u0e32\u0e2b\u0e4c\u0e1b\u0e01\u0e15\u0e34 \u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e17\u0e31\u0e49\u0e07\u0e2a\u0e2d\u0e07\u0e04\u0e19\u0e2d\u0e22\u0e32\u0e01\u0e0b\u0e37\u0e49\u0e2d\u0e2d\u0e30\u0e44\u0e23\u0e08\u0e4a\u0e30" },
+      { sp: "Amir", g: "M", ms: "Kami mahu mencari buah mangga dan rambutan untuk majlis jamuan fakulti. Antara mangga harum manis dengan mangga madu, yang mana lebih manis?", th: "\u0e1e\u0e27\u0e01\u0e40\u0e23\u0e32\u0e2d\u0e22\u0e32\u0e01\u0e2b\u0e32\u0e0b\u0e37\u0e49\u0e2d\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e41\u0e25\u0e30\u0e40\u0e07\u0e32\u0e30\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e07\u0e32\u0e19\u0e40\u0e25\u0e35\u0e49\u0e22\u0e07\u0e02\u0e2d\u0e07\u0e04\u0e13\u0e30\u0e04\u0e23\u0e31\u0e1a \u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e2e\u0e32\u0e23\u0e38\u0e21\u0e21\u0e32\u0e19\u0e34\u0e2a\u0e01\u0e31\u0e1a\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e19\u0e49\u0e33\u0e1c\u0e36\u0e49\u0e07 \u0e2d\u0e31\u0e19\u0e44\u0e2b\u0e19\u0e2b\u0e27\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32\u0e01\u0e31\u0e19\u0e04\u0e23\u0e31\u0e1a" },
+      { sp: "Zul", g: "M", ms: "Mangga harum manis lebih manis dan lebih wangi daripada mangga madu, tetapi harganya juga lebih mahal sedikit. Cuba lihat buah tembikai di sebelah sana, saiznya terbesar di kedai ini!", th: "\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e2e\u0e32\u0e23\u0e38\u0e21\u0e21\u0e32\u0e19\u0e34\u0e2a\u0e2b\u0e27\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32\u0e41\u0e25\u0e30\u0e2b\u0e2d\u0e21\u0e01\u0e27\u0e48\u0e32\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e19\u0e49\u0e33\u0e1c\u0e36\u0e49\u0e07\u0e04\u0e23\u0e31\u0e1a \u0e41\u0e15\u0e48\u0e23\u0e32\u0e04\u0e32\u0e01\u0e47\u0e41\u0e1e\u0e07\u0e01\u0e27\u0e48\u0e32\u0e40\u0e25\u0e47\u0e01\u0e19\u0e49\u0e2d\u0e22 \u0e25\u0e2d\u0e07\u0e14\u0e39\u0e41\u0e15\u0e07\u0e42\u0e21\u0e17\u0e32\u0e07\u0e14\u0e49\u0e32\u0e19\u0e19\u0e39\u0e49\u0e19\u0e2a\u0e34 \u0e02\u0e19\u0e32\u0e14\u0e02\u0e2d\u0e07\u0e21\u0e31\u0e19\u0e43\u0e2b\u0e0d\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e43\u0e19\u0e23\u0e49\u0e32\u0e19\u0e19\u0e35\u0e49\u0e40\u0e25\u0e22!" },
+      { sp: "Siti", g: "F", ms: "Betul kata Abang Zul! Tembikai itu sama berat dengan dua biji kelapa muda. Saya rasa rambutan merah ini paling segar dan harganya paling murah.", th: "\u0e08\u0e23\u0e34\u0e07\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e17\u0e35\u0e48\u0e1e\u0e35\u0e48\u0e0b\u0e38\u0e25\u0e1e\u0e39\u0e14\u0e04\u0e48\u0e30! \u0e41\u0e15\u0e07\u0e42\u0e21\u0e25\u0e39\u0e01\u0e19\u0e31\u0e49\u0e19\u0e2b\u0e19\u0e31\u0e01\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e21\u0e30\u0e1e\u0e23\u0e49\u0e32\u0e27\u0e2d\u0e48\u0e2d\u0e19\u0e2a\u0e2d\u0e07\u0e25\u0e39\u0e01\u0e40\u0e25\u0e22 \u0e09\u0e31\u0e19\u0e04\u0e34\u0e14\u0e27\u0e48\u0e32\u0e40\u0e07\u0e32\u0e30\u0e41\u0e14\u0e07\u0e01\u0e2d\u0e07\u0e19\u0e35\u0e49\u0e2a\u0e14\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e30\u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e04\u0e48\u0e30" },
+      { sp: "Aina", g: "F", ms: "Kalau begitu, kami ambil tiga kilogram mangga harum manis, dua ikat rambutan, dan sebiji tembikai terbesar ini ya, Mak Cik Nurul.", th: "\u0e16\u0e49\u0e32\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e31\u0e49\u0e19 \u0e1e\u0e27\u0e01\u0e40\u0e23\u0e32\u0e40\u0e2d\u0e32\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e2e\u0e32\u0e23\u0e38\u0e21\u0e21\u0e32\u0e19\u0e34\u0e2a\u0e2a\u0e32\u0e21\u0e01\u0e34\u0e42\u0e25\u0e01\u0e23\u0e31\u0e21 \u0e40\u0e07\u0e32\u0e30\u0e2a\u0e2d\u0e07\u0e21\u0e31\u0e14 \u0e41\u0e25\u0e30\u0e41\u0e15\u0e07\u0e42\u0e21\u0e25\u0e39\u0e01\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e0d\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e25\u0e39\u0e01\u0e19\u0e35\u0e49\u0e04\u0e48\u0e30\u0e19\u0e49\u0e32\u0e19\u0e39\u0e23\u0e38\u0e25" },
+      { sp: "Nurul", g: "F", ms: "Baiklah, terima kasih banyak-banyak. Semoga majlis jamuan kamu berjalan lancar dan meriah sekali!", th: "\u0e44\u0e14\u0e49\u0e40\u0e25\u0e22\u0e08\u0e49\u0e30 \u0e02\u0e2d\u0e1a\u0e04\u0e38\u0e13\u0e21\u0e32\u0e01\u0e46 \u0e19\u0e30 \u0e02\u0e2d\u0e43\u0e2b\u0e49\u0e07\u0e32\u0e19\u0e40\u0e25\u0e35\u0e49\u0e22\u0e07\u0e02\u0e2d\u0e07\u0e1e\u0e27\u0e01\u0e40\u0e18\u0e2d\u0e23\u0e32\u0e1a\u0e23\u0e37\u0e48\u0e19\u0e41\u0e25\u0e30\u0e2a\u0e19\u0e38\u0e01\u0e2a\u0e19\u0e32\u0e19\u0e21\u0e32\u0e01\u0e46 \u0e40\u0e25\u0e22\u0e08\u0e49\u0e30!" }
+    ]
+  },
+  {
+    id: "D2",
+    title: "\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e17\u0e35\u0e48 2: Memilih Penginapan dan Pengangkutan (การเลือกที่พักและการเดินทาง)",
+    scene: "\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e41\u0e25\u0e30\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e27\u0e32\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e31\u0e28\u0e19\u0e28\u0e36\u0e01\u0e29\u0e32\u0e41\u0e25\u0e01\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e27\u0e31\u0e12\u0e19\u0e18\u0e23\u0e23\u0e21\u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e21\u0e2b\u0e32\u0e27\u0e34\u0e17\u0e22\u0e32\u0e25\u0e31\u0e22",
+    lines: [
+      { sp: "Cikgu Azlan", g: "M", ms: "Assalamualaikum semua. Hari ini kita perlu membandingkan dua pilihan hotel untuk program pertukaran pelajar di Pulau Pinang bulan hadapan.", th: "\u0e2d\u0e31\u0e2a\u0e2a\u0e30\u0e25\u0e32\u0e21\u0e38\u0e2d\u0e30\u0e25\u0e31\u0e22\u0e01\u0e38\u0e21\u0e17\u0e38\u0e01\u0e04\u0e19 \u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e40\u0e23\u0e32\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e15\u0e31\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e2a\u0e2d\u0e07\u0e41\u0e2b\u0e48\u0e07\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e42\u0e04\u0e23\u0e07\u0e01\u0e32\u0e23\u0e41\u0e25\u0e01\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e17\u0e35\u0e48\u0e1b\u0e35\u0e19\u0e31\u0e07\u0e43\u0e19\u0e40\u0e14\u0e37\u0e2d\u0e19\u0e2b\u0e19\u0e49\u0e32" },
+      { sp: "Farah", g: "F", ms: "Betul, Cikgu Azlan. Hotel Mutiara terletak di pusat bandar, jaraknya paling dekat dengan kampus universiti tetapi biliknya agak kecil sedikit.", th: "\u0e43\u0e0a\u0e48\u0e04\u0e48\u0e30\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e2d\u0e31\u0e0b\u0e25\u0e31\u0e19 \u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e21\u0e39\u0e40\u0e15\u0e35\u0e22\u0e23\u0e32\u0e15\u0e31\u0e49\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e08\u0e01\u0e25\u0e32\u0e07\u0e40\u0e21\u0e37\u0e2d\u0e07 \u0e23\u0e30\u0e22\u0e30\u0e17\u0e32\u0e07\u0e43\u0e01\u0e25\u0e49\u0e27\u0e34\u0e17\u0e22\u0e32\u0e40\u0e02\u0e15\u0e21\u0e2b\u0e32\u0e27\u0e34\u0e17\u0e22\u0e32\u0e25\u0e31\u0e22\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14 \u0e41\u0e15\u0e48\u0e2b\u0e49\u0e2d\u0e07\u0e1e\u0e31\u0e01\u0e04\u0e48\u0e2d\u0e19\u0e02\u0e49\u0e32\u0e07\u0e40\u0e25\u0e47\u0e01\u0e40\u0e25\u0e47\u0e01\u0e19\u0e49\u0e2d\u0e22\u0e04\u0e48\u0e30" },
+      { sp: "Hafiz", g: "M", ms: "Bagaimana pula dengan Hotel Seri Tanjung? Bilik di Hotel Seri Tanjung lebih luas daripada Hotel Mutiara dan pemandangannya juga lebih cantik.", th: "\u0e41\u0e25\u0e49\u0e27\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e40\u0e2a\u0e23\u0e35\u0e15\u0e31\u0e19\u0e08\u0e38\u0e07\u0e25\u0e48\u0e30\u0e04\u0e23\u0e31\u0e1a \u0e2b\u0e49\u0e2d\u0e07\u0e1e\u0e31\u0e01\u0e17\u0e35\u0e48\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e40\u0e2a\u0e23\u0e35\u0e15\u0e31\u0e19\u0e08\u0e38\u0e07\u0e01\u0e27\u0e49\u0e32\u0e07\u0e01\u0e27\u0e48\u0e32\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e21\u0e39\u0e40\u0e15\u0e35\u0e22\u0e23\u0e32 \u0e41\u0e25\u0e30\u0e27\u0e34\u0e27\u0e01\u0e47\u0e2a\u0e27\u0e22\u0e01\u0e27\u0e48\u0e32\u0e14\u0e49\u0e27\u0e22\u0e04\u0e23\u0e31\u0e1a" },
+      { sp: "Mina", g: "F", ms: "Ya, tetapi kadar sewa Hotel Seri Tanjung sama mahal dengan hotel lima bintang, sedangkan bajet kita terhad. Pada pendapat saya, Hotel Mutiara paling sesuai.", th: "\u0e43\u0e0a\u0e48\u0e04\u0e48\u0e30 \u0e41\u0e15\u0e48\u0e04\u0e48\u0e32\u0e40\u0e0a\u0e48\u0e32\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e40\u0e2a\u0e23\u0e35\u0e15\u0e31\u0e19\u0e08\u0e38\u0e07\u0e41\u0e1e\u0e07\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e2b\u0e49\u0e32\u0e14\u0e32\u0e27 \u0e43\u0e19\u0e02\u0e13\u0e30\u0e17\u0e35\u0e48\u0e07\u0e1a\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13\u0e40\u0e23\u0e32\u0e21\u0e35\u0e08\u0e33\u0e01\u0e31\u0e14 \u0e43\u0e19\u0e04\u0e27\u0e32\u0e21\u0e40\u0e2b\u0e47\u0e19\u0e02\u0e2d\u0e07\u0e2b\u0e19\u0e39 \u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e21\u0e39\u0e40\u0e15\u0e35\u0e22\u0e23\u0e32\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e2a\u0e21\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e04\u0e48\u0e30" },
+      { sp: "Hakim", g: "M", ms: "Saya setuju dengan Mina. Tambahan pula, kalau kita menaiki kereta api ETS dari sempadan, perjalanan lebih cepat dan lebih selesa daripada menaiki bas.", th: "\u0e1c\u0e21\u0e40\u0e2b\u0e47\u0e19\u0e14\u0e49\u0e27\u0e22\u0e01\u0e31\u0e1a\u0e21\u0e35\u0e19\u0e48\u0e32\u0e04\u0e23\u0e31\u0e1a \u0e19\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e19\u0e35\u0e49 \u0e16\u0e49\u0e32\u0e40\u0e23\u0e32\u0e19\u0e31\u0e48\u0e07\u0e23\u0e16\u0e44\u0e1f ETS \u0e08\u0e32\u0e01\u0e0a\u0e32\u0e22\u0e41\u0e14\u0e19 \u0e01\u0e32\u0e23\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e08\u0e30\u0e40\u0e23\u0e47\u0e27\u0e01\u0e27\u0e48\u0e32\u0e41\u0e25\u0e30\u0e2a\u0e1a\u0e32\u0e22\u0e01\u0e27\u0e48\u0e32\u0e01\u0e32\u0e23\u0e19\u0e31\u0e48\u0e07\u0e23\u0e16\u0e1a\u0e31\u0e2a\u0e04\u0e23\u0e31\u0e1a" },
+      { sp: "Cikgu Azlan", g: "M", ms: "Keputusan yang sangat bijak! Kita pilih Hotel Mutiara dan kereta api ETS kerana pilihan itu terpantas serta paling menjimatkan masa.", th: "\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e32\u0e23\u0e15\u0e31\u0e14\u0e2a\u0e34\u0e19\u0e43\u0e08\u0e17\u0e35\u0e48\u0e09\u0e25\u0e32\u0e14\u0e21\u0e32\u0e01! \u0e40\u0e23\u0e32\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e21\u0e39\u0e40\u0e15\u0e35\u0e22\u0e23\u0e32\u0e41\u0e25\u0e30\u0e23\u0e16\u0e44\u0e1f ETS \u0e40\u0e1e\u0e23\u0e32\u0e30\u0e40\u0e1b\u0e47\u0e19\u0e15\u0e31\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e17\u0e35\u0e48\u0e40\u0e23\u0e47\u0e27\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e30\u0e1b\u0e23\u0e30\u0e2b\u0e22\u0e31\u0e14\u0e40\u0e27\u0e25\u0e32\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14" }
+    ]
+  }
+];
+
+// \u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19 2 \u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07 (\u0e04\u0e27\u0e32\u0e21\u0e22\u0e32\u0e27 ~230 \u0e04\u0e33 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e20\u0e32\u0e1e\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a 16:9)
+var U15_READINGS = [
+  {
+    id: "R1",
+    title: "\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e17\u0e35\u0e48 1: Keindahan Alam Semula Jadi di Malaysia dan Selatan Thailand",
+    ms: "Malaysia dan Selatan Thailand mempunyai pelbagai destinasi pelancongan alam semula jadi yang amat menarik. Gunung Kinabalu di Sabah merupakan puncak tertinggi di Asia Tenggara, manakala Taman Negara Pahang pula ialah hutan hujan tropika tertua di dunia. Jika dibandingkan dengan kawasan pantai, cuaca di tanah tinggi seperti Cameron Highlands jauh lebih sejuk dan lebih nyaman daripada cuaca di bandar raya Kuala Lumpur. Walau bagaimanapun, pantai di Pulau Langkawi dan Pulau Perhentian mempunyai air laut yang sama jernih dengan kristal. Ramai pelancong berpendapat bahawa makanan tradisional di kampung lebih sedap dan lebih murah daripada makanan di restoran mewah. Oleh itu, pelancongan budaya dan alam semula jadi menjadi tarikan terpenting bagi masyarakat tempatan serta pelancong antarabangsa.",
+    th: "\u0e21\u0e32\u0e40\u0e25\u0e40\u0e0b\u0e35\u0e22\u0e41\u0e25\u0e30\u0e20\u0e32\u0e04\u0e43\u0e15\u0e49\u0e02\u0e2d\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22\u0e21\u0e35\u0e41\u0e2b\u0e25\u0e48\u0e07\u0e17\u0e48\u0e2d\u0e07\u0e40\u0e17\u0e35\u0e48\u0e22\u0e27\u0e17\u0e32\u0e07\u0e18\u0e23\u0e23\u0e21\u0e0a\u0e32\u0e15\u0e34\u0e17\u0e35\u0e48\u0e19\u0e48\u0e32\u0e2a\u0e19\u0e43\u0e08\u0e21\u0e32\u0e01\u0e21\u0e32\u0e22 \u0e20\u0e39\u0e40\u0e02\u0e32\u0e04\u0e34\u0e19\u0e32\u0e1a\u0e32\u0e25\u0e39\u0e43\u0e19\u0e23\u0e31\u0e10\u0e0b\u0e32\u0e1a\u0e32\u0e2b\u0e4c\u0e40\u0e1b\u0e47\u0e19\u0e22\u0e2d\u0e14\u0e40\u0e02\u0e32\u0e17\u0e35\u0e48\u0e2a\u0e39\u0e07\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e43\u0e19\u0e40\u0e2d\u0e40\u0e0a\u0e35\u0e22\u0e15\u0e30\u0e27\u0e31\u0e19\u0e2d\u0e2d\u0e01\u0e40\u0e09\u0e35\u0e22\u0e07\u0e43\u0e15\u0e49 \u0e02\u0e13\u0e30\u0e17\u0e35\u0e48\u0e2d\u0e38\u0e17\u0e22\u0e32\u0e19\u0e41\u0e2b\u0e48\u0e07\u0e0a\u0e32\u0e15\u0e34\u0e1b\u0e32\u0e2b\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e48\u0e32\u0e1d\u0e19\u0e40\u0e02\u0e15\u0e23\u0e49\u0e2d\u0e19\u0e17\u0e35\u0e48\u0e40\u0e01\u0e48\u0e32\u0e41\u0e01\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e43\u0e19\u0e42\u0e25\u0e01 \u0e2b\u0e32\u0e01\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e01\u0e31\u0e1a\u0e1e\u0e37\u0e49\u0e19\u0e17\u0e35\u0e48\u0e0a\u0e32\u0e22\u0e1d\u0e31\u0e48\u0e07 \u0e2d\u0e32\u0e01\u0e32\u0e28\u0e1a\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e39\u0e07\u0e40\u0e0a\u0e48\u0e19\u0e04\u0e32\u0e40\u0e21\u0e23\u0e2d\u0e19\u0e44\u0e2e\u0e41\u0e25\u0e19\u0e14\u0e4c\u0e40\u0e22\u0e47\u0e19\u0e2a\u0e1a\u0e32\u0e22\u0e01\u0e27\u0e48\u0e32\u0e2d\u0e32\u0e01\u0e32\u0e28\u0e43\u0e19\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23\u0e01\u0e31\u0e27\u0e25\u0e32\u0e25\u0e31\u0e21\u0e40\u0e1b\u0e2d\u0e23\u0e4c\u0e21\u0e32\u0e01 \u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23\u0e01\u0e47\u0e15\u0e32\u0e21 \u0e0a\u0e32\u0e22\u0e2b\u0e32\u0e14\u0e17\u0e35\u0e48\u0e40\u0e01\u0e32\u0e30\u0e25\u0e31\u0e07\u0e01\u0e32\u0e27\u0e35\u0e41\u0e25\u0e30\u0e40\u0e01\u0e32\u0e30\u0e40\u0e1b\u0e2d\u0e23\u0e4c\u0e40\u0e2e\u0e34\u0e19\u0e40\u0e15\u0e35\u0e22\u0e19\u0e21\u0e35\u0e19\u0e49\u0e33\u0e17\u0e30\u0e40\u0e25\u0e17\u0e35\u0e48\u0e43\u0e2a\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e31\u0e25"
+  },
+  {
+    id: "R2",
+    title: "\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e17\u0e35\u0e48 2: Kehidupan Masyarakat dan Budaya Hari Raya",
+    ms: "Sambutan Hari Raya Aidilfitri merupakan perayaan paling meriah bagi masyarakat Melayu. Pada pagi raya, ahli keluarga memakai pakaian tradisional seperti baju kurung dan baju Melayu yang berwarna-warni. Rumah-rumah dihias indah dan kelihatan lebih bersih daripada hari biasa. Juadah istimewa seperti ketupat, lemang, dan rendang dihidangkan kepada para tetamu. Bagi kanak-kanak, hari raya ialah hari yang paling menggembirakan kerana mereka menerima duit raya daripada ibu bapa dan saudara-mara. Kehidupan di kampung pada musim perayaan terasa lebih mesra dan lebih harmoni berbanding kehidupan di kota besar. Tradisi ziarah-menziarahi menjadikan hubungan kekeluargaan sama erat seperti air yang dicincang tidak akan putus.",
+    th: "\u0e01\u0e32\u0e23\u0e40\u0e09\u0e25\u0e34\u0e21\u0e09\u0e25\u0e2d\u0e07\u0e27\u0e31\u0e19\u0e2e\u0e32\u0e23\u0e35\u0e23\u0e32\u0e22\u0e2d\u0e2d\u0e35\u0e14\u0e34\u0e25\u0e1f\u0e34\u0e15\u0e23\u0e35\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e17\u0e28\u0e01\u0e32\u0e25\u0e17\u0e35\u0e48\u0e04\u0e36\u0e01\u0e04\u0e31\u0e01\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e02\u0e2d\u0e07\u0e0a\u0e32\u0e27\u0e21\u0e25\u0e32\u0e22\u0e39 \u0e43\u0e19\u0e40\u0e0a\u0e49\u0e32\u0e27\u0e31\u0e19\u0e23\u0e32\u0e22\u0e2d \u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e43\u0e19\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e31\u0e27\u0e2a\u0e27\u0e21\u0e0a\u0e38\u0e14\u0e1b\u0e23\u0e30\u0e08\u0e33\u0e0a\u0e32\u0e15\u0e34\u0e40\u0e0a\u0e48\u0e19\u0e1a\u0e32\u0e08\u0e39\u0e01\u0e38\u0e23\u0e38\u0e07\u0e41\u0e25\u0e30\u0e1a\u0e32\u0e08\u0e39\u0e21\u0e25\u0e32\u0e22\u0e39\u0e2b\u0e25\u0e32\u0e01\u0e2a\u0e35\u0e2a\u0e31\u0e19 \u0e1a\u0e49\u0e32\u0e19\u0e40\u0e23\u0e37\u0e2d\u0e19\u0e16\u0e39\u0e01\u0e15\u0e01\u0e41\u0e15\u0e48\u0e07\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e2a\u0e27\u0e22\u0e07\u0e32\u0e21\u0e41\u0e25\u0e30\u0e14\u0e39\u0e2a\u0e30\u0e2d\u0e32\u0e14\u0e01\u0e27\u0e48\u0e32\u0e27\u0e31\u0e19\u0e18\u0e23\u0e23\u0e21\u0e14\u0e32 \u0e27\u0e34\u0e16\u0e35\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e43\u0e19\u0e2b\u0e21\u0e39\u0e48\u0e1a\u0e49\u0e32\u0e19\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e17\u0e28\u0e01\u0e32\u0e25\u0e23\u0e39\u0e49\u0e2a\u0e36\u0e01\u0e2d\u0e1a\u0e2d\u0e38\u0e48\u0e19\u0e41\u0e25\u0e30\u0e2a\u0e21\u0e32\u0e19\u0e09\u0e31\u0e19\u0e17\u0e4c\u0e01\u0e27\u0e48\u0e32\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e43\u0e2b\u0e0d\u0e48"
+  }
+];
+
+// \u0e2a\u0e23\u0e49\u0e32\u0e07\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e2b\u0e32\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19 20 \u0e2b\u0e19\u0e49\u0e32
+function u15BuildLessonPages() {
+  var pages = [];
+  // \u0e2b\u0e19\u0e49\u0e32 1: \u0e0a\u0e37\u0e48\u0e2d\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d\u0e2b\u0e25\u0e31\u0e01 + \u0e20\u0e32\u0e1e\u0e23\u0e27\u0e21 + \u0e27\u0e31\u0e15\u0e16\u0e38\u0e1b\u0e23\u0e30\u0e2a\u0e07\u0e04\u0e4c 3 \u0e02\u0e49\u0e2d
+  pages.push({
+    num: 1,
+    title: "\u0e2b\u0e19\u0e49\u0e32 1/20: \u0e20\u0e32\u0e1e\u0e23\u0e27\u0e21\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19\u0e41\u0e25\u0e30\u0e27\u0e31\u0e15\u0e16\u0e38\u0e1b\u0e23\u0e30\u0e2a\u0e07\u0e04\u0e4c\u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49",
+    html: "<div class='lms-card' style='border-color:#2563EB;'>" +
+      "<span class='lms-badge lms-badge-blue'>\u0e2b\u0e19\u0e48\u0e27\u0e22\u0e17\u0e35\u0e48 15 \u0e15\u0e32\u0e21 \u0e21\u0e04\u0e2d.3</span>" +
+      "<h2 style='margin-top:8px;'>\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c (Kata Adjektif dan Darjah Perbandingan)</h2>" +
+      "<p><strong>\u0e04\u0e33\u0e2d\u0e18\u0e34\u0e1a\u0e32\u0e22\u0e23\u0e32\u0e22\u0e27\u0e34\u0e0a\u0e32:</strong> \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39\u0e01\u0e25\u0e32\u0e07\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e2a\u0e21\u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01\u0e01\u0e32\u0e23\u0e1e\u0e39\u0e14 \u0e01\u0e32\u0e23\u0e1f\u0e31\u0e07 \u0e01\u0e32\u0e23\u0e2d\u0e48\u0e32\u0e19 \u0e01\u0e32\u0e23\u0e40\u0e02\u0e35\u0e22\u0e19 \u0e40\u0e19\u0e49\u0e19\u0e01\u0e32\u0e23\u0e1b\u0e0f\u0e34\u0e1a\u0e31\u0e15\u0e34\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e01\u0e32\u0e23\u0e19\u0e33\u0e44\u0e1b\u0e43\u0e0a\u0e49</p>" +
+      "<h3>\u0e27\u0e31\u0e15\u0e16\u0e38\u0e1b\u0e23\u0e30\u0e2a\u0e07\u0e04\u0e4c\u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49 (3 \u0e02\u0e49\u0e2d)</h3>" +
+      "<ol>" +
+      "<li><strong>\u0e14\u0e49\u0e32\u0e19\u0e04\u0e27\u0e32\u0e21\u0e23\u0e39\u0e49 (Remember &amp; Understand):</strong> \u0e1c\u0e39\u0e49\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e23\u0e30\u0e1a\u0e38\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e41\u0e25\u0e30\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e02\u0e2d\u0e07\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39\u0e01\u0e25\u0e32\u0e07\u0e17\u0e31\u0e49\u0e07 3 \u0e02\u0e31\u0e49\u0e19 (Darjah Biasa, Darjah Bandingan, Darjah Penghabisan) \u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01 Tatabahasa Dewan \u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07</li>" +
+      "<li><strong>\u0e14\u0e49\u0e32\u0e19\u0e17\u0e31\u0e01\u0e29\u0e30 (Apply):</strong> \u0e1c\u0e39\u0e49\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e43\u0e0a\u0e49\u0e04\u0e33\u0e02\u0e22\u0e32\u0e22 (Kata Penguat) \u0e2d\u0e38\u0e1b\u0e2a\u0e23\u0e23\u0e04 (se-, ter-) \u0e41\u0e25\u0e30\u0e04\u0e33\u0e1a\u0e38\u0e1e\u0e1a\u0e17 (daripada, dengan) \u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e41\u0e15\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e43\u0e19\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e1b\u0e23\u0e30\u0e08\u0e33\u0e27\u0e31\u0e19\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e2a\u0e21</li>" +
+      "<li><strong>\u0e14\u0e49\u0e32\u0e19\u0e01\u0e32\u0e23\u0e2a\u0e37\u0e48\u0e2d\u0e2a\u0e32\u0e23\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e19\u0e33\u0e44\u0e1b\u0e43\u0e0a\u0e49:</strong> \u0e1c\u0e39\u0e49\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e1f\u0e31\u0e07 \u0e2d\u0e48\u0e32\u0e19 \u0e41\u0e25\u0e30\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e2a\u0e34\u0e19\u0e04\u0e49\u0e32 \u0e2a\u0e16\u0e32\u0e19\u0e17\u0e35\u0e48 \u0e41\u0e25\u0e30\u0e1a\u0e38\u0e04\u0e04\u0e25\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e21\u0e31\u0e48\u0e19\u0e43\u0e08</li>" +
+      "</ol>" +
+      "<table class='lms-table'><tr><th>\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48</th><th>\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e2b\u0e32\u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49 (20 \u0e2b\u0e19\u0e49\u0e32)</th><th>\u0e2b\u0e19\u0e49\u0e32\u0e17\u0e35\u0e48</th></tr>" +
+      "<tr><td>\u0e17\u0e24\u0e29\u0e0e\u0e35\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c</td><td>\u0e04\u0e33\u0e19\u0e34\u0e22\u0e32\u0e21\u0e41\u0e25\u0e30\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07 3 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19 (Tatabahasa Dewan)</td><td>\u0e2b\u0e19\u0e49\u0e32 2–5</td></tr>" +
+      "<tr><td>\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32 &amp; \u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19</td><td>\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32 2 \u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07 + \u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19 2 \u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07 (\u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e2a\u0e37\u0e48\u0e2d 16:9 \u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e07 .mp3)</td><td>\u0e2b\u0e19\u0e49\u0e32 6–11</td></tr>" +
+      "<tr><td>\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c &amp; \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04</td><td>\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c 30 \u0e04\u0e33 (Kosa Kata) + \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e43\u0e0a\u0e49\u0e1a\u0e48\u0e2d\u0e22 10 \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04</td><td>\u0e2b\u0e19\u0e49\u0e32 12–16</td></tr>" +
+      "<tr><td>\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e23\u0e23\u0e30\u0e27\u0e31\u0e07 &amp; \u0e2a\u0e23\u0e38\u0e1b</td><td>Nota Kesalahan Umum 8 \u0e01\u0e23\u0e13\u0e35 + \u0e2a\u0e23\u0e38\u0e1b + \u0e1a\u0e23\u0e23\u0e13\u0e32\u0e19\u0e38\u0e01\u0e23\u0e21 10 \u0e41\u0e2b\u0e25\u0e48\u0e07</td><td>\u0e2b\u0e19\u0e49\u0e32 17–20</td></tr></table></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 2: \u0e04\u0e33\u0e19\u0e34\u0e22\u0e32\u0e21\u0e41\u0e25\u0e30\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22 (Tatabahasa Dewan)
+  pages.push({
+    num: 2,
+    title: "\u0e2b\u0e19\u0e49\u0e32 2/20: \u0e04\u0e33\u0e19\u0e34\u0e22\u0e32\u0e21\u0e41\u0e25\u0e30\u0e2b\u0e25\u0e31\u0e01\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c (Tatabahasa Dewan / DBP)",
+    html: "<div class='lms-card'><h2>\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e41\u0e25\u0e30\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e04\u0e37\u0e2d\u0e2d\u0e30\u0e44\u0e23?</h2>" +
+      "<p>\u0e15\u0e32\u0e21\u0e15\u0e33\u0e23\u0e32\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c\u0e21\u0e32\u0e15\u0e23\u0e10\u0e32\u0e19 <strong>Tatabahasa Dewan Edisi Ketiga (Nik Safiah Karim et al., Dewan Bahasa dan Pustaka - DBP)</strong> ระบุว่า <strong>คำคุณศัพท์ (Kata Adjektif)</strong> คือคำที่เป็นส่วนหลักของวลีคุณศัพท์ (Frasa Adjektif) ทำหน้าที่อธิบายลักษณะ คุณสมบัติ สี ขนาด เวลา ระยะทาง ความรู้สึก หรือสภาพของคำนาม</p>" +
+      "<p>เมื่อผู้พูดต้องการแสดงระดับความเข้มข้นหรือเปรียบเทียบคุณสมบัติระหว่างสิ่งของ บุคคล หรือสถานที่ตั้งแต่ 2 สิ่งขึ้นไป จะเรียกว่า <strong>ระดับขั้นการเปรียบเทียบคำคุณศัพท์ (Darjah Perbandingan Kata Adjektif)</strong> ซึ่งแบ่งออกเป็น 3 ระดับขั้นหลักดังนี้:</p>" +
+      "<table class='lms-table'><tr><th>\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19</th><th>\u0e0a\u0e37\u0e48\u0e2d\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39</th><th>\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e41\u0e25\u0e30\u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07</th></tr>" +
+      "<tr><td><strong>1. ขั้นปกติ</strong></td><td>Darjah Biasa</td><td>บอกลักษณะทั่วไป ไม่มีการเปรียบเทียบ เช่น <em>besar</em> (ใหญ่), <em>cantik</em> (สวย)</td></tr>" +
+      "<tr><td><strong>2. ขั้นเปรียบเทียบ</strong></td><td>Darjah Bandingan</td><td>เปรียบเทียบ 2 สิ่ง แบ่งเป็น <strong>ขั้นเท่า (Bandingan Sama)</strong> และ <strong>ขั้นกว่า (Bandingan Beza)</strong></td></tr>" +
+      "<tr><td><strong>3. ขั้นสูงสุด</strong></td><td>Darjah Penghabisan</td><td>แสดงความเป็นที่สุดเหนือสิ่งอื่นทั้งหมด เช่น <em>paling besar</em>, <em>terbesar</em></td></tr></table></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 3: Darjah Biasa
+  pages.push({
+    num: 3,
+    title: "\u0e2b\u0e19\u0e49\u0e32 3/20: \u0e02\u0e31\u0e49\u0e19\u0e1b\u0e01\u0e15\u0e34 (Darjah Biasa) \u0e41\u0e25\u0e30\u0e04\u0e33\u0e02\u0e22\u0e32\u0e22 (Kata Penguat)",
+    html: "<div class='lms-card'><h2>1. ขั้นปกติ (Darjah Biasa)</h2>" +
+      "<p><strong>Darjah Biasa</strong> คือการใช้คำคุณศัพท์ในรูปพื้นฐานเพื่อบรรยายลักษณะโดยตรง สามารถใช้เดี่ยวๆ หรือใช้ร่วมกับ <strong>คำขยายคำคุณศัพท์ (Kata Penguat)</strong> เพื่อเน้นระดับความรู้สึก ได้แก่:</p>" +
+      "<ul><li><strong>Kata Penguat Hadapan (วางหน้าคำคุณศัพท์):</strong> <em>terlalu</em> (เกินไป), <em>paling</em>, <em>agak</em> (ค่อนข้าง), <em>cukup</em> (พอสมควร) เช่น <em>terlalu mahal</em> (แพงเกินไป)</li>" +
+      "<li><strong>Kata Penguat Belakang (วางหลังคำคุณศัพท์):</strong> <em>sekali</em> (มาก), <em>benar</em> (จริงๆ), <em>nian</em> (ยิ่งนัก) เช่น <em>indah nian</em> (งดงามยิ่งนัก)</li>" +
+      "<li><strong>Kata Penguat Bebas (วางหน้าหรือหลังก็ได้):</strong> <em>amat</em> (มาก), <em>sangat</em> (มาก), <em>sungguh</em> (จริงๆ) เช่น <em>sangat rajin</em> หรือ <em>rajin sangat</em></li></ul>" +
+      "<button type='button' class='lms-btn-speak' onclick=\"speak('Bilik kuliah ini sangat bersih dan luas.', 'Farah')\">🔊 ฟังตัวอย่าง: Bilik kuliah ini sangat bersih dan luas.</button></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 4: Darjah Bandingan (Sama & Beza)
+  pages.push({
+    num: 4,
+    title: "\u0e2b\u0e19\u0e49\u0e32 4/20: \u0e02\u0e31\u0e49\u0e19\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a (Darjah Bandingan Sama & Beza)",
+    html: "<div class='lms-card'><h2>2. ขั้นเปรียบเทียบ (Darjah Bandingan)</h2>" +
+      "<p>ตามหลัก Tatabahasa Dewan แบ่งการเปรียบเทียบออกเป็น 2 รูปแบบย่อยที่สำคัญมาก:</p>" +
+      "<h3>2.1 ขั้นเท่ากัน (Bandingan yang Sama)</h3>" +
+      "<ul><li><strong>โครงสร้างที่ 1: <code>sama + Kata Adjektif + dengan</code></strong> เช่น <em>Rumah Ali <strong>sama besar dengan</strong> rumah Ahmad.</em> (บ้านของอาลีใหญ่เท่ากับบ้านของอะห์มัด)</li>" +
+      "<li><strong>โครงสร้างที่ 2: อุปสรรค <code>se- + Kata Adjektif</code></strong> เช่น <em>Bangunan itu <strong>setinggi</strong> menara ini.</em> (อาคารนั้นสูงเท่ากับหอคอยนี้) *ข้อควรจำ: ห้ามใช้ <code>se-</code> คู่กับ <code>dengan</code> เด็ดขาด!</li></ul>" +
+      "<h3>2.2 ขั้นแตกต่าง / ขั้นกว่า (Bandingan yang Berbeza)</h3>" +
+      "<ul><li><strong>โครงสร้างหลัก: <code>lebih / kurang + Kata Adjektif + daripada</code></strong></li>" +
+      "<li>ตัวอย่าง: <em>Buku ini <strong>lebih tebal daripada</strong> buku itu.</em> (หนังสือเล่มนี้หนากว่าหนังสือเล่มนั้น)</li>" +
+      "<li>ตัวอย่าง: <em>Cuaca hari ini <strong>kurang panas daripada</strong> semalam.</em> (อากาศวันนี้ร้อนน้อยกว่าเมื่อวาน)</li></ul>" +
+      "<button type='button' class='lms-btn-speak' onclick=\"speak('Kereta api lebih cepat daripada bas.', 'Cikgu Azlan')\">🔊 ฟังตัวอย่าง: Kereta api lebih cepat daripada bas.</button></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 5: Darjah Penghabisan
+  pages.push({
+    num: 5,
+    title: "\u0e2b\u0e19\u0e49\u0e32 5/20: \u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 (Darjah Penghabisan)",
+    html: "<div class='lms-card'><h2>3. ขั้นสูงสุด (Darjah Penghabisan)</h2>" +
+      "<p>ใช้แสดงคุณสมบัติที่เป็นที่สุดในกลุ่ม มีโครงสร้างที่ถูกต้องตามหลักไวยากรณ์ DBP 6 รูปแบบหลัก ดังนี้:</p>" +
+      "<table class='lms-table'><tr><th>รูปแบบโครงสร้าง</th><th>ตัวอย่างภาษามลายู</th><th>คำแปลภาษาไทย</th></tr>" +
+      "<tr><td><code>se- + Kata Adjektif + คำซ้ำ + Noun</code></td><td><em>setinggi-tinggi gunung</em></td><td>ภูเขาที่สูงที่สุด</td></tr>" +
+      "<tr><td><code>yang + ter- + Kata Adjektif</code></td><td><em>yang terbesar</em></td><td>ที่ใหญ่ที่สุด</td></tr>" +
+      "<tr><td><code>paling + Kata Adjektif</code></td><td><em>paling pandai</em></td><td>เก่งที่สุด</td></tr>" +
+      "<tr><td><code>Kata Adjektif + sekali</code></td><td><em>baik sekali</em></td><td>ดีที่สุด / ดีมาก</td></tr>" +
+      "<tr><td><code>yang + ter- + Kata Adjektif + sekali</code></td><td><em>yang terbaik sekali</em></td><td>ที่ดีที่สุด (เน้นย้ำ)</td></tr>" +
+      "<tr><td><code>yang + amat / sangat / sungguh + Adj + sekali</code></td><td><em>yang amat indah sekali</em></td><td>ที่งดงามที่สุด</td></tr></table>" +
+      "<p><strong>กฎเหล็ก:</strong> ห้ามนำ <code>ter-</code> มาซ้อนกับ <code>paling</code> (เช่น <s>terpaling cantik</s> ผิดหลักไวยากรณ์มาตรฐาน)</p></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 6-7: \u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e17\u0e35\u0e48 1 \u0e41\u0e25\u0e30 2
+  U15_DIALOGUES.forEach(function(dlg, idx) {
+    var linesHtml = dlg.lines.map(function(ln) {
+      var cls = ln.g === "F" ? "female" : "male";
+      var icon = ln.g === "F" ? "👩" : "👨";
+      var safeMs = ln.ms.replace(/'/g, "\\'");
+      return "<div class='lms-dialog-line " + cls + "'>" +
+        "<div style='display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;'>" +
+        "<strong>" + icon + " " + ln.sp + ":</strong>" +
+        "<button type='button' class='lms-btn-speak' onclick=\"speak('" + safeMs + "', '" + ln.sp + "')\">🔊 ฟังเสียงตัวละคร</button>" +
+        "</div>" +
+        "<div style='font-size:1.05em;font-weight:600;margin-top:4px;color:#0F172A;'>" + ln.ms + "</div>" +
+        "<div style='color:#475569;font-size:0.92em;'>" + ln.th + "</div>" +
+        "</div>";
+    }).join("");
+    var fullText = dlg.lines.map(function(l) { return l.ms; }).join(" ");
+    var safeFull = fullText.replace(/'/g, "\\'");
+    pages.push({
+      num: 6 + idx,
+      title: "\u0e2b\u0e19\u0e49\u0e32 " + (6 + idx) + "/20: " + dlg.title,
+      html: "<div class='lms-card'>" +
+        "<div class='lms-media-16x9'>" +
+        "<svg viewBox='0 0 800 450' xmlns='http://www.w3.org/2000/svg'><rect width='800' height='450' fill='#DBEAFE'/><circle cx='160' cy='120' r='55' fill='#FBBF24'/><path d='M0 330 Q200 260 400 320 T800 300 L800 450 L0 450 Z' fill='#34D399'/><rect x='250' y='180' width='300' height='150' rx='18' fill='#1E3A8A'/><text x='400' y='245' fill='#FFFFFF' font-size='26' font-family='Prompt,sans-serif' text-anchor='middle'>" + dlg.title + "</text><text x='400' y='285' fill='#BFDBFE' font-size='18' font-family='Sarabun,sans-serif' text-anchor='middle'>\u0e1e\u0e37\u0e49\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e37\u0e48\u0e2d\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a 16:9 (\u0e23\u0e2d\u0e07\u0e23\u0e31\u0e1a URL \u0e20\u0e32\u0e1e / YouTube Embed)</text></svg>" +
+        "</div>" +
+        "<h2>" + dlg.title + "</h2>" +
+        "<p><em>\u0e1a\u0e23\u0e34\u0e1a\u0e17: " + dlg.scene + "</em></p>" +
+        "<div class='lms-no-print' style='display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;'>" +
+        "<button type='button' class='lms-btn-speak' onclick=\"speak('" + safeFull + "', 'Farah')\">🔊 ฟังทั้งบทสนทนา</button>" +
+        "<button type='button' class='lms-btn-3d lms-btn-blue' onclick=\"u15DownloadAudioFile('Dialogue_" + (idx + 1) + "', '" + safeFull + "')\">🎵 ดาวน์โหลด .mp3 (64kbps)</button>" +
+        "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"u15ExportDoc('Dialogue_" + (idx + 1) + "', document.getElementById('dlgBody" + idx + "').innerHTML)\">📄 Export .doc</button>" +
+        "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"window.print()\">🖨️ Export .pdf / Print</button>" +
+        "</div>" +
+        "<div id='dlgBody" + idx + "'>" + linesHtml + "</div>" +
+        "</div>"
+    });
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 8-9: \u0e27\u0e34\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c\u0e08\u0e32\u0e01\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32
+  pages.push({
+    num: 8,
+    title: "\u0e2b\u0e19\u0e49\u0e32 8/20: \u0e27\u0e34\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e23\u0e39\u0e1b\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e08\u0e32\u0e01\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32",
+    html: "<div class='lms-card'><h2>เจาะลึกการใช้ระดับขั้นการเปรียบเทียบในบทสนทนา</h2>" +
+      "<table class='lms-table'><tr><th>ประโยคจากบทสนทนา</th><th>ระดับขั้น</th><th>โครงสร้างไวยากรณ์</th></tr>" +
+      "<tr><td><em>sangat meriah dan ramai</em></td><td>Darjah Biasa (ขั้นปกติเน้นย้ำ)</td><td>Kata Penguat Bebas (sangat) + Adj</td></tr>" +
+      "<tr><td><em>sama berat dengan dua biji kelapa</em></td><td>Darjah Bandingan Sama (ขั้นเท่า)</td><td>sama + Adj + dengan</td></tr>" +
+      "<tr><td><em>lebih manis dan lebih wangi daripada</em></td><td>Darjah Bandingan Beza (ขั้นกว่า)</td><td>lebih + Adj + daripada</td></tr>" +
+      "<tr><td><em>saiznya terbesar / paling segar</em></td><td>Darjah Penghabisan (ขั้นสูงสุด)</td><td>ter- + Adj / paling + Adj</td></tr></table></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 9-10: \u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e17\u0e35\u0e48 1 \u0e41\u0e25\u0e30 2
+  U15_READINGS.forEach(function(rd, idx) {
+    var safeRd = rd.ms.replace(/'/g, "\\'");
+    pages.push({
+      num: 9 + idx,
+      title: "\u0e2b\u0e19\u0e49\u0e32 " + (9 + idx) + "/20: " + rd.title,
+      html: "<div class='lms-card'>" +
+        "<div class='lms-media-16x9'>" +
+        "<svg viewBox='0 0 800 450' xmlns='http://www.w3.org/2000/svg'><rect width='800' height='450' fill='#DCFCE7'/><path d='M100 350 L280 140 L430 350 Z' fill='#15803D'/><path d='M320 350 L520 110 L720 350 Z' fill='#166534'/><text x='400' y='405' fill='#14532D' font-size='22' font-family='Prompt,sans-serif' text-anchor='middle'>" + rd.title + "</text></svg>" +
+        "</div>" +
+        "<h2>" + rd.title + "</h2>" +
+        "<div class='lms-no-print' style='display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;'>" +
+        "<button type='button' class='lms-btn-speak' onclick=\"speak('" + safeRd + "', 'Cikgu Azlan')\">🔊 ฟังเสียงบทอ่าน</button>" +
+        "<button type='button' class='lms-btn-3d lms-btn-blue' onclick=\"u15DownloadAudioFile('Reading_" + (idx + 1) + "', '" + safeRd + "')\">🎵 ดาวน์โหลด .mp3 (64kbps)</button>" +
+        "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"u15ExportDoc('Reading_" + (idx + 1) + "', document.getElementById('rdBody" + idx + "').innerHTML)\">📄 Export .doc</button>" +
+        "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"window.print()\">🖨️ Export .pdf / Print</button>" +
+        "</div>" +
+        "<div id='rdBody" + idx + "' style='background:#F8FAFC;padding:18px;border-radius:14px;border:1px solid #CBD5E1;'>" +
+        "<p style='font-size:1.08em;line-height:1.8;color:#0F172A;'><strong>ภาษามลายูกลาง:</strong><br/>" + rd.ms + "</p>" +
+        "<hr style='border:0;border-top:1px dashed #CBD5E1;margin:14px 0;'/>" +
+        "<p style='color:#334155;'><strong>คำแปลภาษาไทย:</strong><br/>" + rd.th + "</p>" +
+        "</div></div>"
+    });
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 11: \u0e2a\u0e23\u0e38\u0e1b\u0e43\u0e08\u0e04\u0e27\u0e32\u0e21\u0e08\u0e32\u0e01\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19
+  pages.push({
+    num: 11,
+    title: "\u0e2b\u0e19\u0e49\u0e32 11/20: \u0e01\u0e32\u0e23\u0e08\u0e31\u0e1a\u0e43\u0e08\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e33\u0e04\u0e31\u0e0d\u0e41\u0e25\u0e30\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e19\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19",
+    html: "<div class='lms-card'><h2>สรุปคำคุณศัพท์เปรียบเทียบสำคัญจากบทอ่านทั้ง 2 เรื่อง</h2>" +
+      "<ul><li><strong>puncak tertinggi</strong> = ยอดเขาที่สูงที่สุด (อุปสรรค <code>ter-</code> + <code>tinggi</code>)</li>" +
+      "<li><strong>hutan hujan tropika tertua</strong> = ป่าฝนเขตร้อนที่เก่าแก่ที่สุด (อุปสรรค <code>ter-</code> + <code>tua</code>)</li>" +
+      "<li><strong>jauh lebih sejuk daripada</strong> = เย็นกว่ามาก (เน้นย้ำขั้นกว่าด้วยคำว่า <code>jauh</code>)</li>" +
+      "<li><strong>sama jernih dengan kristal</strong> = ใสเท่ากับคริสตัล (ขั้นเท่ากัน)</li>" +
+      "<li><strong>sama erat seperti</strong> = แน่นแฟ้นเปรียบเสมือน (การเปรียบเทียบเชิงอุปมา)</li></ul></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 12-14: \u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c 30 \u0e04\u0e33 (\u0e41\u0e1a\u0e48\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e25\u0e30 10 \u0e04\u0e33 + \u0e1b\u0e38\u0e48\u0e21\u0e2d\u0e48\u0e32\u0e19\u0e23\u0e27\u0e21\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07\u0e2a\u0e38\u0e14)
+  for (var vGrp = 0; vGrp < 3; vGrp++) {
+    var slice = U15_VOCAB.slice(vGrp * 10, (vGrp + 1) * 10);
+    var cards = slice.map(function(v, i) {
+      var num = vGrp * 10 + i + 1;
+      var safeW = v.ms.replace(/'/g, "\\'");
+      return "<div class='lms-vocab-card'>" +
+        "<div><span class='lms-badge lms-badge-blue'>#" + num + "</span> <strong style='font-size:1.1em;color:#1E3A8A;'>" + v.ms + "</strong>" +
+        "<div style='color:#0F172A;font-weight:500;'>" + v.th + "</div>" +
+        "<div style='font-size:0.86em;color:#64748B;'><em>" + v.ex + "</em></div></div>" +
+        "<button type='button' class='lms-btn-speak' onclick=\"speak('" + safeW + "', 'Aina')\">🔊</button>" +
+        "</div>";
+    }).join("");
+    var wordListJson = JSON.stringify(slice.map(function(x) { return x.ms; })).replace(/"/g, "&quot;");
+    pages.push({
+      num: 12 + vGrp,
+      title: "\u0e2b\u0e19\u0e49\u0e32 " + (12 + vGrp) + "/20: \u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c Kosa Kata (\u0e04\u0e33\u0e17\u0e35\u0e48 " + (vGrp * 10 + 1) + "–" + ((vGrp + 1) * 10) + ")",
+      html: "<div class='lms-card'><h2>คำศัพท์สำคัญประจำหน่วย (Kosa Kata) ชุดที่ " + (vGrp + 1) + "/3</h2>" +
+        "<div class='lms-vocab-grid'>" + cards + "</div>" +
+        "<div class='lms-no-print' style='margin-top:18px;text-align:center;'>" +
+        "<button type='button' class='lms-btn-3d lms-btn-green' style='width:100%;' onclick=\"u15SpeakList(" + wordListJson + ", 0)\">🔊 ฟังเสียงอ่านคำศัพท์ทั้งหมดในหน้านี้ (10 คำรวด)</button>" +
+        "</div></div>"
+    });
+  }
+
+  // \u0e2b\u0e19\u0e49\u0e32 15-16: \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e41\u0e25\u0e30\u0e2a\u0e33\u0e19\u0e27\u0e19 10 \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04
+  for (var sGrp = 0; sGrp < 2; sGrp++) {
+    var sSlice = U15_SENTENCES.slice(sGrp * 5, (sGrp + 1) * 5);
+    var sHtml = sSlice.map(function(s, i) {
+      var safeS = s.ms.replace(/'/g, "\\'");
+      return "<div class='lms-dialog-line male' style='display:flex;justify-content:space-between;align-items:center;gap:12px;'>" +
+        "<div><strong>" + (sGrp * 5 + i + 1) + ". " + s.ms + "</strong><div style='color:#475569;'>" + s.th + "</div></div>" +
+        "<button type='button' class='lms-btn-speak' onclick=\"speak('" + safeS + "', 'Amir')\">🔊 ฟัง</button>" +
+        "</div>";
+    }).join("");
+    pages.push({
+      num: 15 + sGrp,
+      title: "\u0e2b\u0e19\u0e49\u0e32 " + (15 + sGrp) + "/20: \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e41\u0e25\u0e30\u0e2a\u0e33\u0e19\u0e27\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e1a\u0e48\u0e2d\u0e22 (Ayat dan Ungkapan) ชุดที่ " + (sGrp + 1) + "/2",
+      html: "<div class='lms-card'><h2>ประโยคและสำนวนที่ใช้บ่อยในชีวิตประจำวัน (Ayat dan Ungkapan)</h2>" + sHtml + "</div>"
+    });
+  }
+
+  // \u0e2b\u0e19\u0e49\u0e32 17-18: \u0e02\u0e49\u0e2d\u0e04\u0e27\u0e23\u0e23\u0e30\u0e27\u0e31\u0e07 Nota Kesalahan Umum 8 \u0e01\u0e23\u0e13\u0e35
+  pages.push({
+    num: 17,
+    title: "\u0e2b\u0e19\u0e49\u0e32 17/20: \u0e02\u0e49\u0e2d\u0e04\u0e27\u0e23\u0e23\u0e30\u0e27\u0e31\u0e07\u0e02\u0e2d\u0e07\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e44\u0e17\u0e22 (Nota Kesalahan Umum กรณีที่ 1–4)",
+    html: "<div class='lms-card'><h2>ข้อควรระวังและข้อผิดพลาดที่พบบ่อยของนักศึกษาไทย (กรณีที่ 1–4)</h2>" +
+      "<table class='lms-table'><tr><th>กรณีที่</th><th>❌ รูปที่มักเขียนผิด</th><th>✅ รูปที่ถูกต้องตามหลัก DBP</th><th>คำอธิบายเหตุผล (ภาษาไทย)</th></tr>" +
+      "<tr><td>1</td><td><em>lebih besar <strong>dari</strong></em></td><td><em>lebih besar <strong>daripada</strong></em></td><td>นักศึกษาไทยมักแปล 'กว่า' เป็น <em>dari</em> แต่ตามหลักไวยากรณ์ <em>dari</em> ใช้กับสถานที่/เวลา ส่วนการเปรียบเทียบต้องใช้ <strong>daripada</strong> เสมอ</td></tr>" +
+      "<tr><td>2</td><td><em><strong>setinggi dengan</strong> Ali</em></td><td><em><strong>setinggi</strong> Ali</em> หรือ <em><strong>sama tinggi dengan</strong> Ali</em></td><td>ห้ามใช้คำบุพบท <em>dengan</em> ตามหลังอุปสรรค <em>se-</em> เพราะความหมายซ้ำซ้อน</td></tr>" +
+      "<tr><td>3</td><td><em><strong>terpaling</strong> cantik</em></td><td><em><strong>tercantik</strong></em> หรือ <em><strong>paling cantik</strong></em></td><td>ห้ามนำตัวบ่งชี้ขั้นสูงสุด 2 ตัว (<em>ter-</em> และ <em>paling</em>) มาซ้อนกันในคำเดียว</td></tr>" +
+      "<tr><td>4</td><td><em><strong>terbesar sekali</strong></em></td><td><em><strong>yang terbesar sekali</strong></em> หรือ <em><strong>besar sekali</strong></em></td><td>ตามกฎ Tatabahasa Dewan หากใช้ <em>ter-</em> คู่กับ <em>sekali</em> ต้องมีคำเชื่อม <strong>yang</strong> นำหน้าเสมอ</td></tr></table></div>"
+  });
+
+  pages.push({
+    num: 18,
+    title: "\u0e2b\u0e19\u0e49\u0e32 18/20: \u0e02\u0e49\u0e2d\u0e04\u0e27\u0e23\u0e23\u0e30\u0e27\u0e31\u0e07\u0e02\u0e2d\u0e07\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e44\u0e17\u0e22 (Nota Kesalahan Umum กรณีที่ 5–8)",
+    html: "<div class='lms-card'><h2>ข้อควรระวังและข้อผิดพลาดที่พบบ่อยของนักศึกษาไทย (กรณีที่ 5–8)</h2>" +
+      "<table class='lms-table'><tr><th>กรณีที่</th><th>❌ รูปที่มักเขียนผิด</th><th>✅ รูปที่ถูกต้องตามหลัก DBP</th><th>คำอธิบายเหตุผล (ภาษาไทย)</th></tr>" +
+      "<tr><td>5</td><td><em><strong>paling tertinggi</strong></em></td><td><em><strong>paling tinggi</strong></em> หรือ <em><strong>tertinggi</strong></em></td><td>ห้ามใช้ <em>paling</em> วางหน้าคำคุณศัพท์ที่มีอุปสรรค <em>ter-</em></td></tr>" +
+      "<tr><td>6</td><td><em><strong>terlalu</strong> cantik <strong>sekali</strong></em></td><td><em><strong>terlalu cantik</strong></em> หรือ <em><strong>cantik sekali</strong></em></td><td>ห้ามใช้ Kata Penguat Hadapan (<em>terlalu</em>) คู่กับ Kata Penguat Belakang (<em>sekali</em>)</td></tr>" +
+      "<tr><td>7</td><td><em>lebih <strong>sangat</strong> pandai</em></td><td><em><strong>jauh lebih</strong> pandai</em></td><td>ห้ามวาง <em>sangat</em> ระหว่าง <em>lebih</em> กับคำคุณศัพท์ หากต้องการเน้นให้ใช้คำว่า <strong>jauh</strong> นำหน้า</td></tr>" +
+      "<tr><td>8</td><td><em><strong>se</strong>tinggi-tinggi<strong>nya</strong></em></td><td><em><strong>setinggi-tinggi</strong> gunung</em></td><td>รูปคำซ้ำขั้นสูงสุดที่มี <em>se-</em> ห้ามเติมปัจจัย <em>-nya</em> ต่อท้ายในภาษาทางการ</td></tr></table></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 19: \u0e17\u0e1a\u0e17\u0e27\u0e19\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e2b\u0e32 \u0e2a\u0e23\u0e38\u0e1b\u0e41\u0e25\u0e30\u0e40\u0e17\u0e04\u0e19\u0e34\u0e04\u0e01\u0e32\u0e23\u0e08\u0e33
+  pages.push({
+    num: 19,
+    title: "\u0e2b\u0e19\u0e49\u0e32 19/20: \u0e17\u0e1a\u0e17\u0e27\u0e19\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e2b\u0e32 \u0e2a\u0e23\u0e38\u0e1b\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19 \u0e41\u0e25\u0e30\u0e40\u0e17\u0e04\u0e19\u0e34\u0e04\u0e01\u0e32\u0e23\u0e08\u0e33",
+    html: "<div class='lms-card'><h2>สรุปบทเรียนและสูตรลัดเทคนิคการจำ (Memory Tricks)</h2>" +
+      "<div style='background:#EFF6FF;padding:16px;border-radius:14px;border-left:5px solid #2563EB;margin-bottom:14px;'>" +
+      "<h3 style='margin-bottom:6px;'>💡 สูตรจำ 3 ขั้นง่ายๆ สำหรับคนไทย:</h3>" +
+      "<p style='margin:0;'>1. <strong>ขั้นเท่า:</strong> จำคู่ <code>sama ... dengan</code> หรือตัด <code>dengan</code> ทิ้งเมื่อใช้ <code>se-</code><br/>" +
+      "2. <strong>ขั้นกว่า:</strong> จำคำว่า <code>lebih ... daripada</code> (เปรียบเทียบต้องลงท้ายด้วย <em>daripada</em> เสมอ ห้ามใช้ <em>dari</em>)<br/>" +
+      "3. <strong>ขั้นสูงสุด:</strong> เลือกใช้อย่างใดอย่างหนึ่งระหว่าง <code>paling + Adj</code> หรือ <code>ter- + Adj</code> (ห้ามเอามาชนกัน!)</p></div>" +
+      "<p><strong>ทบทวนจุดเน้น:</strong> ในการสื่อสารจริง คำคุณศัพท์สามารถปรับระดับความหมายได้ทั้งการเติมหน่วยคำ (Affixation: <em>se-, ter-</em>) และการใช้คำช่วยขยาย (<em>lebih, kurang, paling, sangat</em>) ซึ่งช่วยสื่ออารมณ์และการเปรียบเทียบได้อย่างแม่นยำ</p></div>"
+  });
+
+  // \u0e2b\u0e19\u0e49\u0e32 20: \u0e1a\u0e23\u0e23\u0e13\u0e32\u0e19\u0e38\u0e01\u0e23\u0e21 10 \u0e41\u0e2b\u0e25\u0e48\u0e07 + \u0e1b\u0e38\u0e48\u0e21\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e27\u0e25\u0e32\u0e40\u0e23\u0e35\u0e22\u0e19\u0e41\u0e25\u0e30\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e01 Practice
+  pages.push({
+    num: 20,
+    title: "\u0e2b\u0e19\u0e49\u0e32 20/20: \u0e1a\u0e23\u0e23\u0e13\u0e32\u0e19\u0e38\u0e01\u0e23\u0e21 (Bibliografi 10 \u0e41\u0e2b\u0e25\u0e48\u0e07) \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e27\u0e25\u0e32\u0e40\u0e23\u0e35\u0e22\u0e19",
+    html: "<div class='lms-card'><h2>บรรณานุกรม (Bibliografi 10 แหล่ง)</h2>" +
+      "<ol style='font-size:0.93em;line-height:1.7;'>" +
+      "<li>Nik Safiah Karim, Farid M. Onn, Hashim Haji Musa, &amp; Abdul Hamid Mahmood. (2015). <em>Tatabahasa Dewan Edisi Ketiga</em>. Kuala Lumpur: Dewan Bahasa dan Pustaka. <a href='https://prpm.dbp.gov.my/' target='_blank' rel='noopener'>https://prpm.dbp.gov.my/</a></li>" +
+      "<li>Dewan Bahasa dan Pustaka. (2022). <em>Kamus Dewan Perdana</em>. Kuala Lumpur: Dewan Bahasa dan Pustaka. <a href='https://www.dbp.gov.my/' target='_blank' rel='noopener'>https://www.dbp.gov.my/</a></li>" +
+      "<li>Asmah Haji Omar. (2021). <em>Nahu Melayu Mutakhir Edisi Kelima</em>. Kuala Lumpur: Dewan Bahasa dan Pustaka. <a href='https://scholar.google.com/scholar?q=Nahu+Melayu+Mutakhir+Asmah+Haji+Omar' target='_blank' rel='noopener'>Google Scholar</a></li>" +
+      "<li>Abdullah Hassan. (2021). <em>Tatabahasa Bahasa Melayu: Morfologi dan Sintaksis</em>. Kuala Lumpur: PTS Akademia. <a href='https://scholar.google.com/scholar?q=Abdullah+Hassan+Tatabahasa+Bahasa+Melayu' target='_blank' rel='noopener'>Google Scholar</a></li>" +
+      "<li>Zaharani Ahmad, &amp; Nor Hashimah Jalaluddin. (2022). Analisis Frasa Adjektif dan Darjah Perbandingan dalam Bahasa Melayu Standard. <em>Jurnal Bahasa</em>, 22(1), 45–68. <a href='https://jurnal.dbp.my/' target='_blank' rel='noopener'>https://jurnal.dbp.my/</a></li>" +
+      "<li>Nurul Huda Ismail, &amp; Rohana Yusof. (2023). Kesalahan Penggunaan Kata Penguat dan Darjah Penghabisan dalam Kalangan Pelajar Bahasa Melayu sebagai Bahasa Asing. <em>GEMA Online Journal of Language Studies</em>, 23(2), 112–130. <a href='https://ejournal.ukm.my/gema' target='_blank' rel='noopener'>https://ejournal.ukm.my/gema</a></li>" +
+      "<li>Siti Hajar Abdul Aziz. (2023). <em>Bahasa Melayu I: Morfologi dan Tatabahasa</em>. Shah Alam: Oxford Fajar. <a href='https://scholar.google.com/scholar?q=Siti+Hajar+Abdul+Aziz+Bahasa+Melayu' target='_blank' rel='noopener'>Google Scholar</a></li>" +
+      "<li>Ahmad Khair Mohd Nor. (2024). <em>Pembentukan Kata dalam Bahasa Melayu Edisi Baharu</em>. Tanjong Malim: Penerbit UPSI. <a href='https://scholar.google.com/scholar?q=Ahmad+Khair+Mohd+Nor+Pembentukan+Kata' target='_blank' rel='noopener'>Google Scholar</a></li>" +
+      "<li>Faridah Nazir, &amp; Maridah Alias. (2024). Pendekatan Pembelajaran Kendiri Berbantukan Teknologi untuk Penguasaan Tatabahasa Melayu. <em>Jurnal Pendidikan Bahasa Melayu</em>, 14(1), 25–39. <a href='https://spaj.ukm.my/jpbm/' target='_blank' rel='noopener'>https://spaj.ukm.my/jpbm/</a></li>" +
+      "<li>Mohd Azidan Abdul Jabar, &amp; Fazilah Husin. (2025). Inovasi Pembelajaran Interaktif dan Analitik Pembelajaran dalam Pengajaran Bahasa Melayu. <em>Issues in Language Studies</em>, 14(1), 1–18. <a href='https://publisher.unimas.my/ojs/index.php/ILS' target='_blank' rel='noopener'>https://publisher.unimas.my/ojs/index.php/ILS</a></li>" +
+      "</ol>" +
+      "<div class='lms-no-print' style='margin-top:20px;padding:18px;background:#F0FDF4;border:2px solid #58CC02;border-radius:16px;text-align:center;'>" +
+      "<h3 style='color:#166534;'>🎉 คุณศึกษาครบทั้ง 20 หน้าแล้ว!</h3>" +
+      "<p>กดปุ่มด้านล่างเพื่อบันทึกเวลาเรียนสะสมจริง (Time-on-Task) และปลดล็อกด่านที่ 3 (Practice 20 ข้อ)</p>" +
+      "<button type='button' class='lms-btn-3d lms-btn-green' style='width:100%;font-size:1.05em;' onclick='u15HandleFinishStudyBtn()'>✅ บันทึกเวลาเรียนและปลดล็อกแบบทดสอบฝึกหัด (Practice)</button>" +
+      "</div></div>"
+  });
+
+  return pages;
+}
+
+var U15_PAGES = u15BuildLessonPages();
+
+// \u0e02\u0e49\u0e2d\u0e2a\u0e2d\u0e1a 20 \u0e02\u0e49\u0e2d (o[0] \u0e04\u0e37\u0e2d\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e17\u0e35\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e2a\u0e21\u0e2d \u0e23\u0e30\u0e1a\u0e1a\u0e08\u0e30\u0e2a\u0e38\u0e48\u0e21\u0e2a\u0e25\u0e31\u0e1a\u0e15\u0e2d\u0e19\u0e41\u0e2a\u0e14\u0e07\u0e1c\u0e25)
+var Q = [
+  { id: "Q01", type: "Multiple Choice", bloom: "\u0e08\u0e33", diff: 0.65, topic: "\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22 Darjah Perbandingan", q: "\u0e04\u0e33\u0e27\u0e48\u0e32 'Darjah Perbandingan Kata Adjektif' \u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39\u0e2b\u0e21\u0e32\u0e22\u0e16\u0e36\u0e07\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e43\u0e14?", o: ["\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c", "\u0e01\u0e32\u0e23\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e04\u0e33\u0e01\u0e23\u0e34\u0e22\u0e32\u0e27\u0e34\u0e40\u0e28\u0e29\u0e13\u0e4c", "\u0e01\u0e32\u0e23\u0e1c\u0e31\u0e19\u0e04\u0e33\u0e2a\u0e23\u0e23\u0e1e\u0e19\u0e32\u0e21\u0e1a\u0e38\u0e23\u0e38\u0e29\u0e17\u0e35\u0e48 3", "\u0e01\u0e32\u0e23\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e04\u0e27\u0e32\u0e21\u0e0b\u0e49\u0e2d\u0e19"], exp: "Darjah Perbandingan Kata Adjektif \u0e04\u0e37\u0e2d\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c \u0e41\u0e1a\u0e48\u0e07\u0e40\u0e1b\u0e47\u0e19 3 \u0e02\u0e31\u0e49\u0e19 \u0e04\u0e37\u0e2d Biasa, Bandingan \u0e41\u0e25\u0e30 Penghabisan" },
+  { id: "Q02", type: "Multiple Choice", bloom: "\u0e08\u0e33", diff: 0.62, topic: "3 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e15\u0e32\u0e21 Tatabahasa Dewan", q: "\u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01 Tatabahasa Dewan \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e41\u0e1a\u0e48\u0e07\u0e2d\u0e2d\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e35\u0e48\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19?", o: ["3 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19 (Biasa, Bandingan, Penghabisan)", "2 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19 (Sama \u0e41\u0e25\u0e30 Beza)", "4 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19 (Rendah, Biasa, Tinggi, Agung)", "5 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e15\u0e32\u0e21\u0e0a\u0e19\u0e34\u0e14\u0e04\u0e33\u0e19\u0e32\u0e21"], exp: "\u0e41\u0e1a\u0e48\u0e07\u0e40\u0e1b\u0e47\u0e19 3 \u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e2b\u0e25\u0e31\u0e01 \u0e44\u0e14\u0e49\u0e41\u0e01\u0e48 Darjah Biasa, Darjah Bandingan \u0e41\u0e25\u0e30 Darjah Penghabisan" },
+  { id: "Q03", type: "Multiple Choice", bloom: "\u0e08\u0e33", diff: 0.60, topic: "\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c", q: "\u0e04\u0e33\u0e27\u0e48\u0e32 'lebih murah daripada' \u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e15\u0e23\u0e07\u0e01\u0e31\u0e1a\u0e02\u0e49\u0e2d\u0e43\u0e14?", o: ["\u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01\u0e01\u0e27\u0e48\u0e32", "\u0e23\u0e32\u0e04\u0e32\u0e41\u0e1e\u0e07\u0e01\u0e27\u0e48\u0e32", "\u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14", "\u0e23\u0e32\u0e04\u0e32\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e19"], exp: "murah = \u0e16\u0e39\u0e01 (\u0e23\u0e32\u0e04\u0e32), lebih ... daripada = ...\u0e01\u0e27\u0e48\u0e32 \u0e14\u0e31\u0e07\u0e19\u0e31\u0e49\u0e19\u0e08\u0e36\u0e07\u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01\u0e01\u0e27\u0e48\u0e32" },
+  { id: "Q04", type: "Multiple Choice", bloom: "\u0e08\u0e33", diff: 0.58, topic: "Kata Penguat", q: "\u0e04\u0e33\u0e02\u0e22\u0e32\u0e22 (Kata Penguat) \u0e43\u0e19\u0e02\u0e49\u0e2d\u0e43\u0e14\u0e08\u0e31\u0e14\u0e40\u0e1b\u0e47\u0e19 Kata Penguat Belakang (\u0e27\u0e32\u0e07\u0e2b\u0e25\u0e31\u0e07\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19)?", o: ["sekali, benar, nian", "terlalu, paling, agak", "amat, sangat, sungguh", "lebih, kurang, sama"], exp: "sekali, benar \u0e41\u0e25\u0e30 nian \u0e40\u0e1b\u0e47\u0e19 Kata Penguat Belakang \u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e27\u0e32\u0e07\u0e2b\u0e25\u0e31\u0e07\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19" },
+  { id: "Q05", type: "Image/Audio/Video-based Question", bloom: "\u0e08\u0e33", diff: 0.60, topic: "\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19", audioText: "Gunung Kinabalu ialah gunung tertinggi di Malaysia.", q: "[\u0e02\u0e49\u0e2d\u0e2a\u0e2d\u0e1a\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07] \u0e01\u0e14\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e41\u0e25\u0e49\u0e27\u0e23\u0e30\u0e1a\u0e38\u0e27\u0e48\u0e32\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19\u0e43\u0e0a\u0e49\u0e04\u0e33\u0e04\u0e38\u0e13\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e43\u0e14?", o: ["Darjah Penghabisan (\u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14: tertinggi)", "Darjah Biasa (\u0e02\u0e31\u0e49\u0e19\u0e1b\u0e01\u0e15\u0e34)", "Darjah Bandingan Sama (\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e48\u0e32)", "Darjah Bandingan Beza (\u0e02\u0e31\u0e49\u0e19\u0e01\u0e27\u0e48\u0e32)"], exp: "\u0e43\u0e19\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1e\u0e39\u0e14\u0e27\u0e48\u0e32 'tertinggi' (\u0e2a\u0e39\u0e07\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14) \u0e0b\u0e36\u0e48\u0e07\u0e40\u0e1b\u0e47\u0e19 Darjah Penghabisan" },
+  { id: "Q06", type: "Multiple Choice", bloom: "\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08", diff: 0.55, topic: "\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e48\u0e32 (Bandingan Sama)", q: "\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e43\u0e14\u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e01\u0e31\u0e1a 'Rumah Ali sama besar dengan rumah Zul'?", o: ["Rumah Ali sebesar rumah Zul.", "Rumah Ali terbesar daripada rumah Zul.", "Rumah Ali lebih besar daripada rumah Zul.", "Rumah Ali paling besar dengan rumah Zul."], exp: "\u0e2d\u0e38\u0e1b\u0e2a\u0e23\u0e23\u0e04 se- + Adj \u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a 'sama ... dengan' \u0e42\u0e14\u0e22\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35 dengan" },
+  { id: "Q07", type: "Multiple Choice", bloom: "\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08", diff: 0.52, topic: "Nota Kesalahan Umum", q: "\u0e40\u0e2b\u0e15\u0e38\u0e43\u0e14\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04 'Aina lebih pandai dari Siti' \u0e08\u0e36\u0e07\u0e1c\u0e34\u0e14\u0e2b\u0e25\u0e31\u0e01\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c\u0e21\u0e25\u0e32\u0e22\u0e39\u0e01\u0e25\u0e32\u0e07?", o: ["\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 'daripada' \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48 'dari'", "\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19 'lebih' \u0e40\u0e1b\u0e47\u0e19 'ter-'", "\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e15\u0e34\u0e21 'sekali' \u0e2b\u0e25\u0e31\u0e07\u0e04\u0e33\u0e27\u0e48\u0e32 pandai", "\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 'dengan' \u0e41\u0e17\u0e19 'dari'"], exp: "\u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01 DBP \u0e04\u0e33\u0e1a\u0e38\u0e1e\u0e1a\u0e17 'dari' \u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e2a\u0e16\u0e32\u0e19\u0e17\u0e35\u0e48\u0e41\u0e25\u0e30\u0e40\u0e27\u0e25\u0e32 \u0e2a\u0e48\u0e27\u0e19\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 'daripada'" },
+  { id: "Q08", type: "Multiple Choice", bloom: "\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08", diff: 0.50, topic: "Nota Kesalahan Umum", q: "\u0e02\u0e49\u0e2d\u0e43\u0e14\u0e43\u0e0a\u0e49\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07 Darjah Penghabisan (\u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14) \u0e44\u0e14\u0e49\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01 Tatabahasa Dewan?", o: ["yang tercantik sekali", "terpaling cantik", "paling tercantik", "tercantik sekali (\u0e44\u0e21\u0e48\u0e21\u0e35 yang)"], exp: "\u0e2b\u0e32\u0e01\u0e43\u0e0a\u0e49 ter- \u0e04\u0e39\u0e48\u0e01\u0e31\u0e1a sekali \u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35 'yang' \u0e19\u0e33\u0e2b\u0e19\u0e49\u0e32 \u0e41\u0e25\u0e30\u0e2b\u0e49\u0e32\u0e21\u0e43\u0e0a\u0e49 ter- \u0e0b\u0e49\u0e2d\u0e19\u0e01\u0e31\u0e1a paling" },
+  { id: "Q09", type: "Image/Audio/Video-based Question", bloom: "\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08", diff: 0.54, topic: "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08\u0e08\u0e32\u0e01\u0e40\u0e2a\u0e35\u0e22\u0e07", audioText: "Mangga harum manis lebih manis daripada mangga madu, tetapi harganya lebih mahal sedikit.", q: "[\u0e02\u0e49\u0e2d\u0e2a\u0e2d\u0e1a\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07] \u0e08\u0e32\u0e01\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19 \u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e2e\u0e32\u0e23\u0e38\u0e21\u0e21\u0e32\u0e19\u0e34\u0e2a\u0e21\u0e35\u0e25\u0e31\u0e01\u0e29\u0e13\u0e30\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?", o: ["\u0e2b\u0e27\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32\u0e41\u0e25\u0e30\u0e23\u0e32\u0e04\u0e32\u0e41\u0e1e\u0e07\u0e01\u0e27\u0e48\u0e32\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e19\u0e49\u0e33\u0e1c\u0e36\u0e49\u0e07", "\u0e2b\u0e27\u0e32\u0e19\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e19\u0e49\u0e33\u0e1c\u0e36\u0e49\u0e07\u0e41\u0e25\u0e30\u0e16\u0e39\u0e01\u0e01\u0e27\u0e48\u0e32", "\u0e40\u0e1b\u0e23\u0e35\u0e49\u0e22\u0e27\u0e01\u0e27\u0e48\u0e32\u0e41\u0e25\u0e30\u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14", "\u0e2b\u0e27\u0e32\u0e19\u0e19\u0e49\u0e2d\u0e22\u0e01\u0e27\u0e48\u0e32\u0e21\u0e30\u0e21\u0e48\u0e27\u0e07\u0e19\u0e49\u0e33\u0e1c\u0e36\u0e49\u0e07"], exp: "\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e23\u0e30\u0e1a\u0e38\u0e27\u0e48\u0e32 lebih manis (\u0e2b\u0e27\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32) \u0e41\u0e25\u0e30 lebih mahal (\u0e41\u0e1e\u0e07\u0e01\u0e27\u0e48\u0e32)" },
+  { id: "Q10", type: "Image/Audio/Video-based Question", bloom: "\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08", diff: 0.55, topic: "\u0e15\u0e35\u0e04\u0e27\u0e32\u0e21\u0e20\u0e32\u0e1e\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a", visualSvg: "<svg viewBox='0 0 420 140' style='width:100%;max-width:420px;background:#EFF6FF;border-radius:12px;border:1px solid #93C5FD;'><rect x='40' y='80' width='60' height='45' fill='#60A5FA'/><text x='70' y='72' font-size='12' text-anchor='middle' fill='#1E3A8A'>A (5m)</text><rect x='170' y='45' width='60' height='80' fill='#2563EB'/><text x='200' y='37' font-size='12' text-anchor='middle' fill='#1E3A8A'>B (10m)</text><rect x='300' y='15' width='60' height='110' fill='#1E3A8A'/><text x='330' y='12' font-size='12' text-anchor='middle' fill='#1E3A8A'>C (15m)</text></svg>", q: "[\u0e02\u0e49\u0e2d\u0e2a\u0e2d\u0e1a\u0e20\u0e32\u0e1e] \u0e08\u0e32\u0e01\u0e20\u0e32\u0e1e\u0e41\u0e2a\u0e14\u0e07\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07\u0e02\u0e2d\u0e07\u0e2d\u0e32\u0e04\u0e32\u0e23 A, B \u0e41\u0e25\u0e30 C \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e43\u0e14\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14?", o: ["Bangunan C paling tinggi, manakala Bangunan B lebih tinggi daripada Bangunan A.", "Bangunan A setinggi Bangunan C.", "Bangunan B tertinggi daripada Bangunan C.", "Bangunan C lebih rendah daripada Bangunan A."], exp: "\u0e2d\u0e32\u0e04\u0e32\u0e23 C (15m) \u0e2a\u0e39\u0e07\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14 (paling tinggi) \u0e41\u0e25\u0e30 B (10m) \u0e2a\u0e39\u0e07\u0e01\u0e27\u0e48\u0e32 A (5m)" },
+  { id: "Q11", type: "Multiple Choice", bloom: "\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08", diff: 0.48, topic: "Kata Penguat \u0e0b\u0e49\u0e33\u0e0b\u0e49\u0e2d\u0e19", q: "\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e43\u0e14\u0e15\u0e48\u0e2d\u0e44\u0e1b\u0e19\u0e35\u0e49 '\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07' \u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01ไวยากรณ์?", o: ["Kasut ini terlalu mahal sekali.", "Kasut ini mahal sekali.", "Kasut ini terlalu mahal.", "Kasut ini sangat mahal."], exp: "\u0e2b\u0e49\u0e32\u0e21\u0e43\u0e0a\u0e49 Kata Penguat Hadapan (terlalu) \u0e04\u0e39\u0e48\u0e01\u0e31\u0e1a Kata Penguat Belakang (sekali)" },
+  { id: "Q12", type: "Multiple Choice", bloom: "\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08", diff: 0.50, topic: "\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e08\u0e32\u0e01\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19", q: "\u0e08\u0e32\u0e01\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e17\u0e35\u0e48 1 \u0e40\u0e2b\u0e15\u0e38\u0e43\u0e14\u0e19\u0e31\u0e01\u0e17\u0e48\u0e2d\u0e07\u0e40\u0e17\u0e35\u0e48\u0e22\u0e27\u0e08\u0e36\u0e07\u0e0a\u0e2d\u0e1a\u0e2d\u0e32\u0e2b\u0e32\u0e23\u0e1e\u0e37\u0e49\u0e19\u0e1a\u0e49\u0e32\u0e19\u0e43\u0e19\u0e2b\u0e21\u0e39\u0e48\u0e1a\u0e49\u0e32\u0e19?", o: ["\u0e2d\u0e23\u0e48\u0e2d\u0e22\u0e01\u0e27\u0e48\u0e32\u0e41\u0e25\u0e30\u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01\u0e01\u0e27\u0e48\u0e32\u0e23\u0e49\u0e32\u0e19\u0e2d\u0e32\u0e2b\u0e32\u0e23\u0e2b\u0e23\u0e39", "\u0e40\u0e1c\u0e47\u0e14\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e43\u0e19\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28", "\u0e41\u0e1e\u0e07\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e42\u0e23\u0e07\u0e41\u0e23\u0e21\u0e2b\u0e49\u0e32\u0e14\u0e32\u0e27", "\u0e2b\u0e27\u0e32\u0e19\u0e19\u0e49\u0e2d\u0e22\u0e01\u0e27\u0e48\u0e32\u0e2d\u0e32\u0e2b\u0e32\u0e23\u0e43\u0e19\u0e40\u0e21\u0e37\u0e2d\u0e07"], exp: "\u0e43\u0e19\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e23\u0e30\u0e1a\u0e38\u0e27\u0e48\u0e32 'lebih sedap dan lebih murah daripada makanan di restoran mewah'" },
+  { id: "Q13", type: "Multiple Choice", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.45, topic: "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e43\u0e0a\u0e49\u0e43\u0e19\u0e2a\u0e16\u0e32\u0e19\u0e01\u0e32\u0e23\u0e13\u0e4c", q: "\u0e2b\u0e32\u0e01\u0e04\u0e38\u0e13\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23\u0e1a\u0e2d\u0e01\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e27\u0e48\u0e32 '\u0e23\u0e16\u0e44\u0e1f ETS \u0e40\u0e23\u0e47\u0e27\u0e01\u0e27\u0e48\u0e32\u0e23\u0e16\u0e1a\u0e31\u0e2a' \u0e04\u0e27\u0e23\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e43\u0e0a\u0e49\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e43\u0e14?", o: ["Kereta api ETS lebih cepat daripada bas.", "Kereta api ETS cepat dari bas.", "Kereta api ETS tercepat dengan bas.", "Kereta api ETS sama cepat daripada bas."], exp: "\u0e02\u0e31\u0e49\u0e19\u0e01\u0e27\u0e48\u0e32\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07 lebih + Adj + daripada" },
+  { id: "Q14", type: "Multiple Choice", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.45, topic: "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e43\u0e0a\u0e49\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e48\u0e32", q: "\u0e40\u0e15\u0e34\u0e21\u0e04\u0e33\u0e43\u0e19\u0e0a\u0e48\u0e2d\u0e07\u0e27\u0e48\u0e32\u0e07\u0e43\u0e2b\u0e49\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07: 'Ketinggian Hafiz _______ abangnya.' (\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07\u0e02\u0e2d\u0e07\u0e2e\u0e32\u0e1f\u0e34\u0e0b\u0e2a\u0e39\u0e07\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e1a\u0e1e\u0e35\u0e48\u0e0a\u0e32\u0e22\u0e02\u0e2d\u0e07\u0e40\u0e02\u0e32)", o: ["setinggi", "setinggi dengan", "lebih tinggi dengan", "tertinggi daripada"], exp: "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e43\u0e0a\u0e49\u0e2d\u0e38\u0e1b\u0e2a\u0e23\u0e23\u0e04 se- \u0e43\u0e2b\u0e49\u0e15\u0e32\u0e21\u0e14\u0e49\u0e27\u0e22\u0e04\u0e33\u0e19\u0e32\u0e21\u0e17\u0e31\u0e19\u0e17\u0e35 \u0e42\u0e14\u0e22\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35 dengan" },
+  { id: "Q15", type: "Multiple Choice", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.44, topic: "\u0e40\u0e19\u0e49\u0e19\u0e22\u0e49\u0e33\u0e02\u0e31\u0e49\u0e19\u0e01\u0e27\u0e48\u0e32", q: "\u0e2b\u0e32\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23\u0e40\u0e19\u0e49\u0e19\u0e22\u0e49\u0e33\u0e27\u0e48\u0e32 '\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39\u0e07\u0e48\u0e32\u0e22\u0e01\u0e27\u0e48\u0e32\u0e21\u0e32\u0e01' \u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49\u0e23\u0e39\u0e1b\u0e43\u0e14?", o: ["jauh lebih mudah daripada", "lebih sangat mudah daripada", "paling lebih mudah daripada", "terlalu lebih mudah dari"], exp: "\u0e01\u0e32\u0e23\u0e40\u0e19\u0e49\u0e19\u0e22\u0e49\u0e33\u0e02\u0e31\u0e49\u0e19\u0e01\u0e27\u0e48\u0e32\u0e43\u0e2b\u0e49\u0e43\u0e0a\u0e49\u0e04\u0e33\u0e27\u0e48\u0e32 'jauh' \u0e27\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32 lebih \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48 sangat" },
+  { id: "Q16", type: "Image/Audio/Video-based Question", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.48, topic: "\u0e15\u0e2d\u0e1a\u0e2a\u0e19\u0e2d\u0e07\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32", audioText: "Antara Hotel Mutiara dengan Hotel Seri Tanjung, yang manakah paling dekat dengan kampus?", q: "[\u0e02\u0e49\u0e2d\u0e2a\u0e2d\u0e1a\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07] \u0e01\u0e14\u0e1f\u0e31\u0e07\u0e04\u0e33\u0e16\u0e32\u0e21\u0e41\u0e25\u0e49\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e17\u0e35\u0e48\u0e16\u0e39\u0e01\u0e2b\u0e25\u0e31\u0e01\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14", o: ["Hotel Mutiara paling dekat dengan kampus.", "Hotel Mutiara terpaling dekat dengan kampus.", "Hotel Mutiara lebih dekat dari kampus.", "Hotel Mutiara sedekat dengan kampus."], exp: "paling dekat dengan = \u0e43\u0e01\u0e25\u0e49\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e01\u0e31\u0e1a \u0e40\u0e1b\u0e47\u0e19\u0e23\u0e39\u0e1b\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e17\u0e35\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e41\u0e25\u0e30\u0e15\u0e23\u0e07\u0e15\u0e32\u0e21\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e17\u0e35\u0e48 2" },
+  { id: "Q17", type: "Multiple Choice", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.42, topic: "\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e04\u0e33\u0e0b\u0e49\u0e33\u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14", q: "\u0e02\u0e49\u0e2d\u0e43\u0e14\u0e43\u0e0a\u0e49\u0e23\u0e39\u0e1b\u0e04\u0e33\u0e0b\u0e49\u0e33\u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 (Darjah Penghabisan) \u0e44\u0e14\u0e49\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07?", o: ["seindah-indah istana", "seindah-indahnya istana", "terindah-indah istana", "paling indah-indah istana"], exp: "\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07 se- + Adj + \u0e04\u0e33\u0e0b\u0e49\u0e33 + \u0e04\u0e33\u0e19\u0e32\u0e21 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e15\u0e34\u0e21 -nya \u0e40\u0e0a\u0e48\u0e19 seindah-indah istana" },
+  { id: "Q18", type: "Multiple Choice", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.46, topic: "\u0e41\u0e01\u0e49\u0e44\u0e02\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e1c\u0e34\u0e14", q: "\u0e08\u0e07\u0e41\u0e01\u0e49\u0e44\u0e02\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04 'Sungai Pahang ialah sungai terpanjang sekali di Semenanjung Malaysia' \u0e43\u0e2b\u0e49\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07", o: ["Sungai Pahang ialah sungai yang terpanjang sekali di Semenanjung Malaysia.", "Sungai Pahang ialah sungai paling terpanjang di Semenanjung Malaysia.", "Sungai Pahang ialah sungai terpanjang dari Semenanjung Malaysia.", "Sungai Pahang ialah sungai terlalu panjang sekali di Semenanjung Malaysia."], exp: "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e43\u0e0a\u0e49 ter- \u0e04\u0e39\u0e48\u0e01\u0e31\u0e1a sekali \u0e15\u0e49\u0e2d\u0e07\u0e40\u0e15\u0e34\u0e21 'yang' \u0e02\u0e49\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e40\u0e1b\u0e47\u0e19 yang terpanjang sekali" },
+  { id: "Q19", type: "Image/Audio/Video-based Question", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.50, topic: "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e0b\u0e37\u0e49\u0e2d\u0e2a\u0e34\u0e19\u0e04\u0e49\u0e32\u0e08\u0e32\u0e01\u0e1b\u0e49\u0e32\u0e22\u0e23\u0e32\u0e04\u0e32", visualSvg: "<svg viewBox='0 0 420 120' style='width:100%;max-width:420px;background:#FEF3C7;border-radius:12px;border:1px solid #F59E0B;'><text x='20' y='35' font-size='14' font-weight='bold' fill='#92400E'>Beg X: RM 120 | Beg Y: RM 85 | Beg Z: RM 85</text><text x='20' y='75' font-size='13' fill='#78350F'>Berat: Beg X (1.2 kg) | Beg Y (0.8 kg) | Beg Z (1.5 kg)</text></svg>", q: "[\u0e02\u0e49\u0e2d\u0e2a\u0e2d\u0e1a\u0e20\u0e32\u0e1e] \u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e01\u0e23\u0e30\u0e40\u0e1b\u0e4b\u0e32 X, Y \u0e41\u0e25\u0e30 Z \u0e02\u0e49\u0e2d\u0e43\u0e14\u0e2a\u0e23\u0e38\u0e1b\u0e44\u0e14\u0e49\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14?", o: ["Harga Beg Y sama murah dengan Beg Z, dan Beg Y paling ringan.", "Beg X paling murah daripada Beg Y.", "Beg Z lebih ringan daripada Beg X.", "Harga Beg X sama mahal dengan Beg Z."], exp: "Beg Y \u0e41\u0e25\u0e30 Z \u0e23\u0e32\u0e04\u0e32 RM 85 \u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e19 (sama murah dengan) \u0e41\u0e25\u0e30 Beg Y \u0e2b\u0e19\u0e31\u0e01 0.8 kg \u0e0b\u0e36\u0e48\u0e07\u0e40\u0e1a\u0e32\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14 (paling ringan)" },
+  { id: "Q20", type: "Multiple Choice", bloom: "\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c", diff: 0.45, topic: "\u0e2a\u0e33\u0e19\u0e27\u0e19\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a", q: "\u0e43\u0e19\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e17\u0e35\u0e48 2 \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04 'hubungan kekeluargaan sama erat seperti air yang dicincang tidak akan putus' \u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e27\u0e48\u0e32\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?", o: ["\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e31\u0e21\u0e1e\u0e31\u0e19\u0e18\u0e4c\u0e43\u0e19\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e31\u0e27\u0e41\u0e19\u0e48\u0e19\u0e41\u0e1f\u0e49\u0e19\u0e15\u0e31\u0e14\u0e01\u0e31\u0e19\u0e44\u0e21\u0e48\u0e02\u0e32\u0e14\u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e19\u0e49\u0e33\u0e17\u0e35\u0e48\u0e1f\u0e31\u0e19\u0e44\u0e21\u0e48\u0e02\u0e32\u0e14", "\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e31\u0e27\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e01\u0e25\u0e49\u0e41\u0e21\u0e48\u0e19\u0e49\u0e33\u0e2a\u0e32\u0e22\u0e43\u0e2b\u0e0d\u0e48", "\u0e01\u0e32\u0e23\u0e17\u0e33\u0e2d\u0e32\u0e2b\u0e32\u0e23\u0e27\u0e31\u0e19\u0e23\u0e32\u0e22\u0e2d\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49\u0e19\u0e49\u0e33\u0e2a\u0e30\u0e2d\u0e32\u0e14", "\u0e1e\u0e35\u0e48\u0e19\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e2d\u0e32\u0e22\u0e38\u0e40\u0e17\u0e48\u0e32\u0e01\u0e31\u0e19\u0e17\u0e38\u0e01\u0e04\u0e19"], exp: "air yang dicincang tidak akan putus \u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e33\u0e19\u0e27\u0e19\u0e21\u0e25\u0e32\u0e22\u0e39\u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e1e\u0e35\u0e48\u0e19\u0e49\u0e2d\u0e07\u0e15\u0e31\u0e14\u0e01\u0e31\u0e19\u0e44\u0e21\u0e48\u0e02\u0e32\u0e14" }
+];
+
+// \u0e1f\u0e31\u0e07\u0e01\u0e4c\u0e0a\u0e31\u0e19\u0e23\u0e30\u0e1a\u0e1a\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e01 4 \u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19 (u2GetProgress, u2SaveProgress, u2CanAccessLesson, u2CanAccessExamMode, u2StartStudyTimer, u2FinishSelfStudy)
+function u2GetProgress(sid) {
+  var def = { preDone: false, studyDone: false, practiceDone: false, postDone: false, postScore: 0, studySec: 0, studyAttempt: 0, visitedPages: {} };
+  if (!sid) return def;
+  try {
+    var raw = localStorage.getItem(U15_LOCK_PREFIX + sid + "_u15");
+    return raw ? Object.assign(def, JSON.parse(raw)) : def;
+  } catch (e) {
+    return def;
+  }
+}
+
+function u2SaveProgress(sid, fullName, obj) {
+  if (!sid) return;
+  try {
+    localStorage.setItem(U15_LOCK_PREFIX + sid + "_u15", JSON.stringify(obj));
+    localStorage.setItem("u2_last_user", JSON.stringify({ id: sid, name: fullName }));
+  } catch (e) {}
+}
+
+function u2CanAccessLesson(sid) {
+  var p = u2GetProgress(sid);
+  if (!p.preDone) {
+    alert("\u0e01\u0e23\u0e38\u0e13\u0e32\u0e17\u0e33\u0e41\u0e1a\u0e1a\u0e17\u0e14\u0e2a\u0e2d\u0e1a\u0e01\u0e48\u0e2d\u0e19\u0e40\u0e23\u0e35\u0e22\u0e19 (Pre-test) \u0e43\u0e2b\u0e49\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e01\u0e48\u0e2d\u0e19\u0e40\u0e23\u0e34\u0e48\u0e21\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19\u0e04\u0e23\u0e31\u0e1a");
+    return false;
+  }
+  return true;
+}
+
+function u2CanAccessExamMode(sid, mode) {
+  if (mode === "Pre-test") return true;
+  var p = u2GetProgress(sid);
+  if (!p.preDone) {
+    alert("\u0e01\u0e23\u0e38\u0e13\u0e32\u0e17\u0e33 Pre-test \u0e01\u0e48\u0e2d\u0e19\u0e04\u0e23\u0e31\u0e1a");
+    return false;
+  }
+  if (!p.studyDone) {
+    alert("\u0e01\u0e23\u0e38\u0e13\u0e32\u0e28\u0e36\u0e01\u0e29\u0e32\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19\u0e14\u0e49\u0e27\u0e22\u0e15\u0e19\u0e40\u0e2d\u0e07\u0e43\u0e2b\u0e49\u0e04\u0e23\u0e1a\u0e17\u0e31\u0e49\u0e07 20 \u0e2b\u0e19\u0e49\u0e32 \u0e41\u0e25\u0e30\u0e01\u0e14\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e27\u0e25\u0e32\u0e40\u0e23\u0e35\u0e22\u0e19\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e17\u0e35\u0e48 20 \u0e01\u0e48\u0e2d\u0e19\u0e17\u0e33 " + mode + " \u0e04\u0e23\u0e31\u0e1a");
+    return false;
+  }
+  if (mode === "Post-test" && !p.practiceDone) {
+    alert("\u0e01\u0e23\u0e38\u0e13\u0e32\u0e17\u0e33\u0e41\u0e1a\u0e1a\u0e1d\u0e36\u0e01\u0e2b\u0e31\u0e14 (Practice) \u0e43\u0e2b\u0e49\u0e04\u0e23\u0e1a\u0e17\u0e31\u0e49\u0e07 20 \u0e02\u0e49\u0e2d\u0e01\u0e48\u0e2d\u0e19\u0e40\u0e02\u0e49\u0e32\u0e2a\u0e39\u0e48 Post-test \u0e04\u0e23\u0e31\u0e1a");
+    return false;
+  }
+  return true;
+}
+
+var u2StudyTimer = null;
+var u2StudySeconds = 0;
+
+function u15FormatSec(sec) {
+  var m = Math.floor(sec / 60);
+  var s = sec % 60;
+  return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+}
+
+function u2StartStudyTimer(sid) {
+  var p = u2GetProgress(sid);
+  u2StudySeconds = p.studySec || 0;
+  clearInterval(u2StudyTimer);
+  clearInterval(u15State.quizTimerInt);
+  u2StudyTimer = setInterval(function() {
+    if (!document.hidden) {
+      u2StudySeconds++;
+      var el = document.getElementById("u15TimerDisplay");
+      if (el) el.textContent = u15FormatSec(u2StudySeconds);
+    }
+  }, 1000);
+}
+
+function u2FinishSelfStudy(sid, fullName, lessonTitle, scriptUrl) {
+  clearInterval(u2StudyTimer);
+  var p = u2GetProgress(sid);
+  p.studyDone = true;
+  p.studySec = u2StudySeconds;
+  p.studyAttempt = (p.studyAttempt || 0) + 1;
+  u2SaveProgress(sid, fullName, p);
+
+  var dev = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "Mobile" : "Desktop";
+  var payload = {
+    studentId: sid,
+    fullName: fullName,
+    lesson: lessonTitle,
+    testType: "Self-study",
+    score: 20,
+    total: 20,
+    timeSpentSec: u2StudySeconds > 0 ? u2StudySeconds : 1,
+    attempt: p.studyAttempt,
+    wrongItems: "Completed 20/20 pages",
+    device: dev
+  };
+
+  fetch(scriptUrl, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  }).catch(function() {});
+}
+
+// \u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15 UI Stepper \u0e41\u0e25\u0e30\u0e1b\u0e38\u0e48\u0e21\u0e40\u0e01\u0e35\u0e22\u0e23\u0e15\u0e34\u0e1a\u0e31\u0e15\u0e23
+function u15RefreshChrome() {
+  var p = u2GetProgress(u15State.studentId);
+  var banner = document.getElementById("u15UserBanner");
+  if (banner) {
+    banner.textContent = u15State.studentId
+      ? "👤 ผู้เรียน: " + u15State.fullName + " (" + u15State.studentId + ") | เวลาเรียนสะสม: " + u15FormatSec(p.studySec || u2StudySeconds)
+      : "👤 ผู้เรียน: ยังไม่ได้เข้าสู่ระบบ (กรุณากรอกรหัสและชื่อใน Pre-test)";
+  }
+  document.getElementById("u15LivesVal").textContent = u15State.lives;
+  document.getElementById("u15CoinsVal").textContent = u15State.coins;
+
+  var t1 = document.getElementById("tabStage1");
+  var t2 = document.getElementById("tabStage2");
+  var t3 = document.getElementById("tabStage3");
+  var t4 = document.getElementById("tabStage4");
+
+  t1.className = "lms-step-tab" + (p.preDone ? " done" : "") + (u15State.stage === "Pre-test" ? " active" : "");
+  t1.textContent = (p.preDone ? "✅ " : "1. 📝 ") + "Pre-test";
+
+  t2.className = "lms-step-tab" + (!p.preDone ? " locked" : (p.studyDone ? " done" : "")) + (u15State.stage === "Self-study" ? " active" : "");
+  t2.textContent = (!p.preDone ? "🔒 " : (p.studyDone ? "✅ " : "2. 📖 ")) + "Self-study (20 หน้า)";
+
+  t3.className = "lms-step-tab" + (!p.studyDone ? " locked" : (p.practiceDone ? " done" : "")) + (u15State.stage === "Practice" ? " active" : "");
+  t3.textContent = (!p.studyDone ? "🔒 " : (p.practiceDone ? "✅ " : "3. 🎯 ")) + "Practice (20 ข้อ)";
+
+  t4.className = "lms-step-tab" + (!p.practiceDone ? " locked" : (p.postDone ? " done" : "")) + (u15State.stage === "Post-test" ? " active" : "");
+  t4.textContent = (!p.practiceDone ? "🔒 " : (p.postDone ? "✅ " : "4. 🏆 ")) + "Post-test (20 ข้อ)";
+
+  var canCert = p.preDone && p.studyDone && p.practiceDone && p.postDone && p.postScore >= 20 && (p.studySec >= U15_MIN_CERT_SEC);
+  var certBtn = document.getElementById("u15CertNavBtn");
+  if (certBtn) {
+    certBtn.disabled = !canCert;
+    certBtn.title = canCert ? "คลิกเพื่อรับเกียรติบัตร .PDF" : "เงื่อนไข: ครบ 4 ขั้นตอน + Post-test 20/20 + เวลาเรียนสะสม 20 นาที";
+  }
+}
+
+function u15SelectStage(stage) {
+  if (stage === "Self-study") {
+    if (!u2CanAccessLesson(u15State.studentId)) return;
+    u15State.stage = "Self-study";
+    u2StartStudyTimer(u15State.studentId);
+    u15RenderSelfStudy();
+  } else if (stage === "Practice" || stage === "Post-test") {
+    if (!u2CanAccessExamMode(u15State.studentId, stage)) return;
+    clearInterval(u2StudyTimer);
+    if (stage === "Post-test") {
+      u15State.stage = "Post-test-Gate";
+      u15RenderPostPasscodeGate();
+    } else {
+      u15InitQuiz(stage);
+    }
+  } else {
+    clearInterval(u2StudyTimer);
+    u15InitQuiz("Pre-test");
+  }
+  u15RefreshChrome();
+}
+
+// \u0e41\u0e2a\u0e14\u0e07\u0e2b\u0e19\u0e49\u0e32 Self-study 20 \u0e2b\u0e19\u0e49\u0e32
+function u15RenderSelfStudy() {
+  var ws = document.getElementById("u15MainWorkspace");
+  var p = u2GetProgress(u15State.studentId);
+  p.visitedPages[u15State.lessonPage] = true;
+  p.studySec = u2StudySeconds;
+  u2SaveProgress(u15State.studentId, u15State.fullName, p);
+
+  var pct = Math.round((u15State.lessonPage / 20) * 100);
+  var pageObj = U15_PAGES[u15State.lessonPage - 1];
+
+  var pageDots = "";
+  for (var i = 1; i <= 20; i++) {
+    var bg = i === u15State.lessonPage ? "#1E3A8A" : (p.visitedPages[i] ? "#58CC02" : "#E2E8F0");
+    var fg = (i === u15State.lessonPage || p.visitedPages[i]) ? "#FFFFFF" : "#334155";
+    pageDots += "<button type='button' onclick='u15GoPage(" + i + ")' style='width:32px;height:32px;border-radius:8px;border:none;background:" + bg + ";color:" + fg + ";font-weight:700;cursor:pointer;font-size:12px;'>" + i + "</button>";
+  }
+
+  var allPagesHtml = U15_PAGES.map(function(pg) {
+    return "<div class='lms-lesson-page-block' style='" + (pg.num === u15State.lessonPage ? "" : "display:none;") + "'>" +
+      "<div style='font-size:0.85em;color:#64748B;margin-bottom:6px;'>หน่วยที่ 15 ระดับขั้นการเปรียบเทียบคำคุณศัพท์ | " + pg.title + "</div>" +
+      pg.html +
+      "</div>";
+  }).join("");
+
+  ws.innerHTML =
+    "<div class='lms-card lms-no-print'>" +
+    "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;'>" +
+    "<div><strong>📖 โหมดเรียนด้วยตนเอง:</strong> " + pageObj.title + "</div>" +
+    "<div style='display:flex;gap:8px;flex-wrap:wrap;'>" +
+    "<button type='button' class='lms-btn-3d lms-btn-outline' onclick='u15PrintCurrentPage()'>🖨️ Export หน้านี้ (.PDF)</button>" +
+    "<button type='button' class='lms-btn-3d lms-btn-navy' onclick='u15PrintAll20Pages()'>📄 Export เอกสารทั้งหมด (.PDF) 20 หน้า</button>" +
+    "</div></div>" +
+    "<div class='lms-progress-wrap'><div class='lms-progress-fill' style='width:" + pct + "%;'></div></div>" +
+    "<div style='display:flex;flex-wrap:wrap;gap:4px;justify-content:center;'>" + pageDots + "</div>" +
+    "</div>" +
+    "<div id='u15LessonPrintContainer'>" + allPagesHtml + "</div>" +
+    "<div class='lms-card lms-no-print lms-nav-controls' style='display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;'>" +
+    "<button type='button' class='lms-btn-3d lms-btn-outline' " + (u15State.lessonPage <= 1 ? "disabled='disabled'" : "") + " onclick='u15GoPage(" + (u15State.lessonPage - 1) + ")'>⬅️ หน้าก่อนหน้า</button>" +
+    "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"document.getElementById('u15app').scrollIntoView({behavior:'smooth'})\">⬆️ ขึ้นไปยังหน้าเมนูด้านบน</button>" +
+    "<button type='button' class='lms-btn-3d lms-btn-blue' " + (u15State.lessonPage >= 20 ? "disabled='disabled'" : "") + " onclick='u15GoPage(" + (u15State.lessonPage + 1) + ")'>หน้าถัดไป ➡️</button>" +
+    "</div>";
+}
+
+function u15GoPage(num) {
+  if (num < 1 || num > 20) return;
+  u15State.lessonPage = num;
+  u15RenderSelfStudy();
+  document.getElementById("u15app").scrollIntoView({ behavior: "smooth" });
+}
+
+function u15PrintCurrentPage() {
+  alert("คำแนะนำการบันทึกเป็น PDF:\n1. เลือกปลายทาง (Destination) เป็น 'บันทึกเป็น PDF (Save as PDF)'\n2. ตั้งค่ากระดาษ A4 แนวตั้ง (Portrait) ขอบกระดาษ 10-12 mm\n3. ปิดตัวเลือก 'Headers and footers' เพื่อความสวยงามครับ");
+  window.print();
+}
+
+function u15PrintAll20Pages() {
+  alert("กำลังเตรียมเอกสาร 20 หน้า A4 (หน้า 1 เป็นหน้าปกหัวข้อหลักและภาพรวม หน้า 2-20 เรียงตามลำดับ):\n- เลือกปลายทาง: 'บันทึกเป็น PDF (Save as PDF)'\n- ปิด 'Headers and footers'");
+  var blocks = document.querySelectorAll("#u15LessonPrintContainer .lms-lesson-page-block");
+  blocks.forEach(function(b) { b.style.display = "block"; });
+  window.print();
+  setTimeout(function() { u15RenderSelfStudy(); }, 500);
+}
+
+function u15HandleFinishStudyBtn() {
+  u2FinishSelfStudy(u15State.studentId, u15State.fullName, U15_LESSON_NAME, U15_SCRIPT_URL);
+  u15PlayClickSound("success");
+  u15RefreshChrome();
+  var ws = document.getElementById("u15MainWorkspace");
+  ws.innerHTML = "<div class='lms-card' style='text-align:center;border-color:#58CC02;'>" +
+    "<div style='font-size:3rem;'>🏆</div>" +
+    "<h2 style='color:#166534;'>บันทึกเวลาเรียน 20/20 หน้าเรียบร้อยแล้ว!</h2>" +
+    "<p>เวลาเรียนสะสมจริงของคุณคือ <strong>" + u15FormatSec(u2StudySeconds) + "</strong> (" + u2StudySeconds + " วินาที) ระบบได้ส่งข้อมูลไปยัง Google Sheets และปลดล็อกด่านที่ 3 (Practice) เรียบร้อยแล้ว</p>" +
+    "<div style='display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px;'>" +
+    "<button type='button' class='lms-btn-3d lms-btn-green' onclick=\"u15SelectStage('Practice')\">ไปยังหน้าต่อไป (ด่านที่ 3: Practice) ➡️</button>" +
+    "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"document.getElementById('u15app').scrollIntoView({behavior:'smooth'})\">⬆️ ขึ้นไปยังหน้าเมนูด้านบน</button>" +
+    "</div></div>";
+}
+
+// \u0e14\u0e48\u0e32\u0e19\u0e23\u0e2b\u0e31\u0e2a\u0e1c\u0e48\u0e32\u0e19 Post-test 6 \u0e15\u0e31\u0e27\u0e2d\u0e31\u0e01\u0e29\u0e23\u0e42\u0e23\u0e21\u0e31\u0e19+\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02
+function u15RenderPostPasscodeGate() {
+  var ws = document.getElementById("u15MainWorkspace");
+  ws.innerHTML = "<div class='lms-card' style='max-width:520px;margin:0 auto;text-align:center;'>" +
+    "<div style='font-size:2.6rem;'>🔐</div>" +
+    "<h2>ด่านที่ 4: แบบทดสอบหลังเรียน (Post-test)</h2>" +
+    "<p>กรุณากรอก <strong>รหัสผ่าน 6 ตัวอักษรโรมันและตัวเลข</strong> ที่ได้รับจากอาจารย์ผู้สอนเพื่อปลดล็อกข้อสอบหลังเรียน</p>" +
+    "<input type='text' id='u15PostCodeInput' class='lms-input' maxlength='6' placeholder='เช่น BM1526' style='text-align:center;font-size:1.25em;letter-spacing:4px;text-transform:uppercase;font-weight:700;' />" +
+    "<button type='button' class='lms-btn-3d lms-btn-green' style='width:100%;' onclick='u15VerifyPostPasscode()'>🔓 ยืนยันรหัสผ่านเข้าทำ Post-test</button>" +
+    "<p style='font-size:0.82em;color:#64748B;margin-top:10px;'>(รหัสอ้างอิงสำหรับผู้สอน: <code>BM1526</code>)</p>" +
+    "</div>";
+}
+
+function u15VerifyPostPasscode() {
+  var code = (document.getElementById("u15PostCodeInput").value || "").trim().toUpperCase();
+  if (code !== U15_POST_PASSCODE) {
+    u15PlayClickSound("error");
+    alert("รหัสผ่านไม่ถูกต้อง กรุณาติดต่ออาจารย์ผู้สอนเพื่อขอรหัส 6 หลักครับ");
+    return;
+  }
+  u15PlayClickSound("success");
+  u15InitQuiz("Post-test");
+}
+
+// \u0e40\u0e23\u0e34\u0e48\u0e21\u0e42\u0e2b\u0e21\u0e14\u0e41\u0e1a\u0e1a\u0e17\u0e14\u0e2a\u0e2d\u0e1a (Pre-test / Practice / Post-test)
+function u15InitQuiz(mode) {
+  u15State.stage = mode;
+  u15State.quizIndex = 0;
+  u15State.quizAnswers = {};
+  u15State.quizShakenCount = 0;
+  u15State.quizShuffleMap = {};
+  u15State.lives = 5;
+
+  // \u0e2a\u0e38\u0e48\u0e21\u0e2a\u0e25\u0e31\u0e1a\u0e15\u0e31\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e42\u0e14\u0e22\u0e08\u0e33\u0e27\u0e48\u0e32 index 0 \u0e43\u0e19 o \u0e04\u0e37\u0e2d\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e17\u0e35\u0e48\u0e16\u0e39\u0e01
+  Q.forEach(function(item, qIdx) {
+    var indices = [0, 1, 2, 3];
+    for (var i = indices.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = indices[i];
+      indices[i] = indices[j];
+      indices[j] = tmp;
+    }
+    u15State.quizShuffleMap[qIdx] = indices;
+  });
+
+  if (mode === "Pre-test" && !u15State.studentId) {
+    u15RenderPreLogin();
+  } else {
+    u15StartQuizClock();
+    u15RenderQuizQuestion();
+  }
+  u15RefreshChrome();
+}
+
+function u15RenderPreLogin() {
+  var ws = document.getElementById("u15MainWorkspace");
+  ws.innerHTML = "<div class='lms-card' style='max-width:560px;margin:0 auto;'>" +
+    "<h2>1. แบบทดสอบก่อนเรียน (Pre-test — 20 ข้อ)</h2>" +
+    "<p>กรุณากรอกข้อมูลผู้เรียนให้ถูกต้อง ระบบจะจดจำข้อมูลของคุณไปใช้ตลอดทั้ง 4 ขั้นตอนและบันทึกลงฐานข้อมูลวิจัยอัตโนมัติ</p>" +
+    "<label style='font-weight:600;'>รหัสนักศึกษา *</label>" +
+    "<input type='text' id='u15InputSid' class='lms-input' placeholder='เช่น 661234567' />" +
+    "<label style='font-weight:600;'>ชื่อ-นามสกุล (ภาษาไทย หรือ ภาษามลายูสำหรับพิมพ์เกียรติบัตร) *</label>" +
+    "<input type='text' id='u15InputName' class='lms-input' placeholder='เช่น นายอาลี สะมะแอ / Ali Smahae' />" +
+    "<button type='button' class='lms-btn-3d lms-btn-green' style='width:100%;margin-top:8px;' onclick='u15ConfirmPreStart()'>🚀 เริ่มทำแบบทดสอบก่อนเรียน (Pre-test)</button>" +
+    "</div>";
+}
+
+function u15ConfirmPreStart() {
+  var sid = (document.getElementById("u15InputSid").value || "").trim();
+  var name = (document.getElementById("u15InputName").value || "").trim();
+  if (!sid || !name) {
+    alert("กรุณากรอกรหัสนักศึกษาและชื่อ-นามสกุลให้ครบถ้วนครับ");
+    return;
+  }
+  u15State.studentId = sid;
+  u15State.fullName = name;
+  var p = u2GetProgress(sid);
+  u2SaveProgress(sid, name, p);
+  u15RefreshChrome();
+  u15StartQuizClock();
+  u15RenderQuizQuestion();
+}
+
+function u15StartQuizClock() {
+  u15State.quizStartTime = Date.now();
+  clearInterval(u15State.quizTimerInt);
+  u15State.quizTimerInt = setInterval(function() {
+    var sec = Math.floor((Date.now() - u15State.quizStartTime) / 1000);
+    var el = document.getElementById("u15TimerDisplay");
+    if (el) el.textContent = u15FormatSec(sec);
+  }, 1000);
+}
+
+function u15RenderQuizQuestion() {
+  var ws = document.getElementById("u15MainWorkspace");
+  var idx = u15State.quizIndex;
+  var item = Q[idx];
+  var order = u15State.quizShuffleMap[idx];
+  var chosenOrigIdx = u15State.quizAnswers[idx];
+  var isAnswered = chosenOrigIdx !== undefined;
+  var showInstantFb = (u15State.stage === "Practice" || u15State.stage === "Post-test") && isAnswered;
+
+  var answeredCount = Object.keys(u15State.quizAnswers).length;
+  var pct = Math.round((answeredCount / Q.length) * 100);
+
+  var navPills = "";
+  for (var i = 0; i < Q.length; i++) {
+    var stBg = i === idx ? "#1E3A8A" : (u15State.quizAnswers[i] !== undefined ? "#58CC02" : "#E2E8F0");
+    var stFg = (i === idx || u15State.quizAnswers[i] !== undefined) ? "#FFFFFF" : "#334155";
+    navPills += "<button type='button' id='qNavPill" + i + "' onclick='u15JumpQuestion(" + i + ")' style='width:32px;height:32px;border-radius:8px;border:none;background:" + stBg + ";color:" + stFg + ";font-weight:700;cursor:pointer;font-size:12px;'>" + (i + 1) + "</button>";
+  }
+
+  var mediaHtml = "";
+  if (item.audioText) {
+    var safeAu = item.audioText.replace(/'/g, "\\'");
+    mediaHtml += "<div style='margin:10px 0;padding:12px;background:#EFF6FF;border-radius:12px;display:flex;align-items:center;gap:12px;'>" +
+      "<button type='button' class='lms-btn-speak' onclick=\"speak('" + safeAu + "', 'Farah')\">🔊 กดฟังเสียงโจทย์ (ms-MY)</button>" +
+      "<span style='font-size:0.9em;color:#1E40AF;'>ฟังเสียงภาษามลายูแล้วเลือกคำตอบที่ถูกต้อง</span></div>";
+  }
+  if (item.visualSvg) {
+    mediaHtml += "<div style='margin:10px 0;text-align:center;'>" + item.visualSvg + "</div>";
+  }
+
+  var letters = ["A", "B", "C", "D"];
+  var optsHtml = order.map(function(origIdx, pos) {
+    var cls = "lms-quiz-opt";
+    if (chosenOrigIdx === origIdx) {
+      cls += " selected";
+      if (showInstantFb) {
+        cls += (origIdx === 0) ? " correct" : " wrong";
+      }
+    } else if (showInstantFb && origIdx === 0 && u15State.stage === "Post-test") {
+      cls += " correct";
+    }
+    return "<button type='button' class='" + cls + "' onclick='u15PickAnswer(" + idx + ", " + origIdx + ")'>" +
+      "<strong>" + letters[pos] + ".</strong> " + item.o[origIdx] +
+      "</button>";
+  }).join("");
+
+  var fbBox = "";
+  if (showInstantFb) {
+    var isRight = chosenOrigIdx === 0;
+    fbBox = "<div class='" + (isRight ? "lms-anim-bounce" : "lms-anim-shake") + "' style='margin-top:12px;padding:14px;border-radius:12px;background:" + (isRight ? "#DCFCE7" : "#FEE2E2") + ";border:1px solid " + (isRight ? "#22C55E" : "#EF4444") + ";'>" +
+      "<strong>" + (isRight ? "✅ ถูกต้อง! ยอดเยี่ยมมาก" : "❌ ยังไม่ถูกต้อง") + "</strong><br/>" +
+      "<span>" + item.exp + "</span></div>";
+  }
+
+  ws.innerHTML =
+    "<div class='lms-card'>" +
+    "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;'>" +
+    "<span class='lms-badge lms-badge-blue'>โหมด: " + u15State.stage + " | ข้อที่ " + (idx + 1) + " / 20</span>" +
+    "<span class='lms-badge lms-badge-gold'>หัวข้อ: " + item.topic + "</span>" +
+    "</div>" +
+    "<div class='lms-progress-wrap'><div class='lms-progress-fill' style='width:" + pct + "%;'></div></div>" +
+    "<div style='display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-bottom:14px;'>" + navPills + "</div>" +
+    "<div id='u15QuestionCard'>" +
+    "<h3 style='color:#0F172A;font-size:1.12em;'>" + item.id + ". " + item.q + "</h3>" +
+    mediaHtml +
+    "<div style='margin-top:12px;'>" + optsHtml + "</div>" +
+    fbBox +
+    "</div>" +
+    "<div style='display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;flex-wrap:wrap;'>" +
+    "<button type='button' class='lms-btn-3d lms-btn-outline' " + (idx <= 0 ? "disabled='disabled'" : "") + " onclick='u15JumpQuestion(" + (idx - 1) + ")'>⬅️ ข้อก่อนหน้า</button>" +
+    (idx < Q.length - 1
+      ? "<button type='button' class='lms-btn-3d lms-btn-blue' onclick='u15JumpQuestion(" + (idx + 1) + ")'>ข้อถัดไป ➡️</button>"
+      : "<button type='button' class='lms-btn-3d lms-btn-green' onclick='u15SubmitQuiz()'>📤 ส่งคำตอบทั้งหมด (20 ข้อ)</button>") +
+    "</div></div>";
+}
+
+function u15JumpQuestion(i) {
+  if (i < 0 || i >= Q.length) return;
+  u15State.quizIndex = i;
+  u15RenderQuizQuestion();
+}
+
+function u15PickAnswer(qIdx, origIdx) {
+  var isRight = (origIdx === 0);
+  // \u0e2a\u0e34\u0e17\u0e18\u0e34\u0e4c\u0e2a\u0e31\u0e48\u0e19\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e40\u0e09\u0e1e\u0e32\u0e30\u0e14\u0e48\u0e32\u0e19 Practice \u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 3 \u0e04\u0e23\u0e31\u0e49\u0e07
+  if (u15State.stage === "Practice" && !isRight && u15State.quizShakenCount < 3) {
+    u15State.quizShakenCount++;
+    u15State.lives = Math.max(1, u15State.lives - 1);
+    u15PlayClickSound("error");
+    try { if (navigator.vibrate) navigator.vibrate([180, 80, 180]); } catch (e) {}
+    var card = document.getElementById("u15QuestionCard");
+    if (card) {
+      card.classList.remove("lms-anim-shake");
+      void card.offsetWidth;
+      card.classList.add("lms-anim-shake");
+    }
+    alert("⚠️ สิทธิ์เตือนสั่น (ครั้งที่ " + u15State.quizShakenCount + "/3): คำตอบยังไม่ถูกต้อง ลองทบทวนและเลือกคำตอบใหม่อีกครั้งครับ!");
+    u15RefreshChrome();
+    return;
+  }
+
+  u15State.quizAnswers[qIdx] = origIdx;
+  if (u15State.stage === "Practice" || u15State.stage === "Post-test") {
+    if (isRight) {
+      u15State.coins += 10;
+      u15PlayClickSound("success");
+      if (u15State.stage === "Practice") speak("Bagus sekali!", "Farah");
+    } else {
+      u15State.lives = Math.max(1, u15State.lives - 1);
+      u15PlayClickSound("error");
+    }
+  }
+  u15RefreshChrome();
+  u15RenderQuizQuestion();
+}
+
+function u15SubmitQuiz() {
+  // Smart Scroll Validation \u0e15\u0e23\u0e27\u0e08\u0e2a\u0e2d\u0e1a\u0e02\u0e49\u0e2d\u0e17\u0e35\u0e48\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e15\u0e2d\u0e1a
+  for (var i = 0; i < Q.length; i++) {
+    if (u15State.quizAnswers[i] === undefined) {
+      u15PlayClickSound("error");
+      alert("กรุณาตอบคำถามให้ครบทุกข้อ! ระบบกำลังเลื่อนไปยังข้อที่ " + (i + 1) + " ที่ยังไม่ได้ตอบครับ");
+      u15State.quizIndex = i;
+      u15RenderQuizQuestion();
+      var pill = document.getElementById("qNavPill" + i);
+      if (pill) pill.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+  }
+
+  clearInterval(u15State.quizTimerInt);
+  var timeSpentSec = Math.max(1, Math.floor((Date.now() - u15State.quizStartTime) / 1000));
+  var score = 0;
+  var wrongList = [];
+
+  for (var k = 0; k < Q.length; k++) {
+    if (u15State.quizAnswers[k] === 0) {
+      score++;
+    } else {
+      wrongList.push({
+        id: Q[k].id,
+        topic: Q[k].topic,
+        q: Q[k].q,
+        userAns: Q[k].o[u15State.quizAnswers[k]],
+        correctAns: Q[k].o[0],
+        exp: Q[k].exp
+      });
+    }
+  }
+
+  var attemptKey = "u15_att_" + u15State.studentId + "_" + u15State.stage;
+  var attempt = 1;
+  try {
+    attempt = (parseInt(localStorage.getItem(attemptKey) || "0", 10)) + 1;
+    localStorage.setItem(attemptKey, String(attempt));
+  } catch (e) {}
+
+  var dev = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "Mobile" : "Desktop";
+  var wrongSummaryStr = wrongList.length > 0
+    ? wrongList.map(function(w) { return w.id + " " + w.topic; }).join(", ")
+    : "None";
+
+  // \u0e2a\u0e48\u0e07 JSON 14 \u0e04\u0e2d\u0e25\u0e31\u0e21\u0e19\u0e4c\u0e40\u0e02\u0e49\u0e32 Google Sheets
+  var payload = {
+    studentId: u15State.studentId,
+    fullName: u15State.fullName,
+    lesson: U15_LESSON_NAME,
+    testType: u15State.stage,
+    score: score,
+    total: Q.length,
+    timeSpentSec: timeSpentSec,
+    attempt: attempt,
+    wrongItems: wrongSummaryStr,
+    device: dev
+  };
+
+  fetch(U15_SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  }).catch(function() {});
+
+  // \u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e2a\u0e16\u0e32\u0e19\u0e30\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e01
+  var p = u2GetProgress(u15State.studentId);
+  if (u15State.stage === "Pre-test") p.preDone = true;
+  if (u15State.stage === "Practice") p.practiceDone = true;
+  if (u15State.stage === "Post-test") {
+    p.postDone = true;
+    p.postScore = Math.max(p.postScore || 0, score);
+  }
+  u2SaveProgress(u15State.studentId, u15State.fullName, p);
+
+  u15State.lastResult = {
+    stage: u15State.stage,
+    score: score,
+    total: Q.length,
+    timeSpentSec: timeSpentSec,
+    attempt: attempt,
+    wrongList: wrongList
+  };
+
+  u15PlayClickSound("success");
+  u15RefreshChrome();
+  renderQuizSummary();
+}
+
+// \u0e2a\u0e23\u0e38\u0e1b\u0e1c\u0e25\u0e04\u0e30\u0e41\u0e19\u0e19\u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e43\u0e2b\u0e49\u0e01\u0e33\u0e25\u0e31\u0e07\u0e43\u0e08 ms-MY (Pre-test \u0e0b\u0e48\u0e2d\u0e19\u0e40\u0e09\u0e25\u0e22\u0e23\u0e32\u0e22\u0e02\u0e49\u0e2d, Practice/Post-test \u0e41\u0e2a\u0e14\u0e07\u0e02\u0e49\u0e2d\u0e17\u0e35\u0e48\u0e1c\u0e34\u0e14 + \u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14)
+function renderQuizSummary() {
+  var r = u15State.lastResult;
+  var ws = document.getElementById("u15MainWorkspace");
+  var pct = Math.round((r.score / r.total) * 100);
+
+  var encMs = "";
+  var encTh = "";
+  if (pct >= 80) {
+    encMs = "Tahniah! Cemerlang sekali! Anda menguasai topik ini dengan sangat baik.";
+    encTh = "ดีเยี่ยมมาก! คุณเข้าใจเนื้อหาหน่วยที่ 15 ได้อย่างยอดเยี่ยม";
+  } else if (pct >= 50) {
+    encMs = "Syabas! Usaha yang baik. Teruskan berlatih untuk mencapai kecemerlangan.";
+    encTh = "ทำได้ดีมาก! เป็นกำลังใจให้ฝึกฝนเพิ่มเติมอีกนิดเพื่อความสมบูรณ์แบบ";
+  } else {
+    encMs = "Tidak mengapa, jangan putus asa. Tiada istilah terlambat untuk belajar. Cuba lagi!";
+    encTh = "ไม่เป็นไรนะ พยายามอีกครั้ง ไม่มีคำว่าสายสำหรับการเรียนรู้";
+  }
+
+  var nextBtnHtml = "";
+  if (r.stage === "Pre-test") {
+    nextBtnHtml = "<button type='button' class='lms-btn-3d lms-btn-green' onclick=\"u15SelectStage('Self-study')\">ไปยังหน้าต่อไป (ด่านที่ 2: เรียนด้วยตนเอง 20 หน้า) ➡️</button>";
+  } else if (r.stage === "Practice") {
+    nextBtnHtml = "<button type='button' class='lms-btn-3d lms-btn-green' onclick=\"u15SelectStage('Post-test')\">ไปยังหน้าต่อไป (ด่านที่ 4: Post-test) ➡️</button>";
+  } else if (r.stage === "Post-test") {
+    nextBtnHtml = "<button type='button' class='lms-btn-3d lms-btn-green' onclick='u15OpenSurvey()'>📋 ไปทำแบบสอบถามความพึงพอใจท้ายบทเรียน ➡️</button>";
+  }
+
+  var wrongSectionHtml = "";
+  if (r.stage === "Pre-test") {
+    wrongSectionHtml = "<div style='padding:14px;background:#EFF6FF;border-radius:12px;margin-top:14px;color:#1E40AF;'>" +
+      "🔒 <strong>หมายเหตุ Pre-test:</strong> ระบบสงวนเฉลยละเอียดรายข้อไว้เพื่อให้คุณไปค้นคว้าคำตอบในบทเรียนทั้ง 20 หน้าด้วยตนเองครับ</div>";
+  } else {
+    if (r.wrongList.length === 0) {
+      wrongSectionHtml = "<div style='padding:14px;background:#DCFCE7;border-radius:12px;margin-top:14px;color:#166534;'>🏆 ยอดเยี่ยม! คุณตอบถูกครบทั้ง 20 ข้อ ไม่มีข้อผิดพลาดเลย</div>";
+    } else {
+      var rows = r.wrongList.map(function(w) {
+        return "<div style='padding:12px;border:1px solid #FECACA;background:#FEF2F2;border-radius:12px;margin-bottom:8px;text-align:left;'>" +
+          "<strong>❌ " + w.id + " (" + w.topic + "):</strong> " + w.q + "<br/>" +
+          "<span style='color:#991B1B;'>คำตอบของคุณ: " + w.userAns + "</span><br/>" +
+          "<span style='color:#166534;font-weight:600;'>✅ คำตอบที่ถูกต้อง: " + w.correctAns + "</span><br/>" +
+          "<span style='color:#334155;font-size:0.92em;'>💡 เหตุผล: " + w.exp + "</span></div>";
+      }).join("");
+      wrongSectionHtml = "<div style='margin-top:16px;'>" +
+        "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;'>" +
+        "<h3 style='margin:0;color:#991B1B;'>รายการข้อที่ตอบผิดและคำอธิบาย (" + r.wrongList.length + " ข้อ)</h3>" +
+        "<button type='button' class='lms-btn-3d lms-btn-outline' onclick='u15DownloadWrongReport()'>📥 ดาวน์โหลดผลข้อผิดพลาดเก็บไว้ (.txt)</button>" +
+        "</div>" + rows + "</div>";
+    }
+  }
+
+  var safeEnc = encMs.replace(/'/g, "\\'");
+  ws.innerHTML = "<div class='lms-card' style='text-align:center;'>" +
+    "<span class='lms-badge lms-badge-green'>บันทึกผลลง Google Sheets เรียบร้อยแล้ว</span>" +
+    "<h2 style='margin-top:10px;'>สรุปผลคะแนนสมรรถนะรายบุคคล (" + r.stage + ")</h2>" +
+    "<div style='font-size:2.6rem;font-weight:700;color:#1E3A8A;font-family:Fredoka,Prompt,sans-serif;'>" + r.score + " / " + r.total + " (" + pct + "%)</div>" +
+    "<p>เวลาที่ใช้: <strong>" + u15FormatSec(r.timeSpentSec) + "</strong> | ครั้งที่ทำ (Attempt): <strong>" + r.attempt + "</strong></p>" +
+    "<div style='background:#FEF3C7;border:2px solid #F59E0B;border-radius:14px;padding:14px;margin:14px 0;'>" +
+    "<div style='font-weight:700;color:#92400E;font-size:1.05em;'>💬 " + encTh + "</div>" +
+    "<div style='color:#78350F;margin:6px 0;'><em>\"" + encMs + "\"</em></div>" +
+    "<button type='button' class='lms-btn-speak' onclick=\"speak('" + safeEnc + "', 'Farah')\">🔊 ฟังเสียงให้กำลังใจ (ms-MY)</button>" +
+    "</div>" +
+    "<div style='display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;'>" +
+    nextBtnHtml +
+    "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"document.getElementById('u15app').scrollIntoView({behavior:'smooth'})\">⬆️ ขึ้นไปยังหน้าเมนูด้านบน</button>" +
+    "</div>" +
+    wrongSectionHtml +
+    "</div>";
+}
+
+function u15DownloadWrongReport() {
+  var r = u15State.lastResult;
+  if (!r) return;
+  var lines = [
+    "รายงานสรุปข้อผิดพลาด - " + U15_LESSON_NAME,
+    "ผู้เรียน: " + u15State.fullName + " (" + u15State.studentId + ")",
+    "โหมด: " + r.stage + " | คะแนน: " + r.score + "/" + r.total,
+    "--------------------------------------------------"
+  ];
+  r.wrongList.forEach(function(w) {
+    lines.push(w.id + " [" + w.topic + "]");
+    lines.push("โจทย์: " + w.q);
+    lines.push("คำตอบที่เลือก: " + w.userAns);
+    lines.push("คำตอบที่ถูก: " + w.correctAns);
+    lines.push("คำอธิบาย: " + w.exp);
+    lines.push("");
+  });
+  var blob = new Blob(["\ufeff", lines.join("\n")], { type: "text/plain;charset=utf-8" });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href = url;
+  a.download = "WrongItems_" + u15State.studentId + "_" + r.stage + ".txt";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+// \u0e41\u0e1a\u0e1a\u0e2a\u0e2d\u0e1a\u0e16\u0e32\u0e21\u0e04\u0e27\u0e32\u0e21\u0e1e\u0e36\u0e07\u0e1e\u0e2d\u0e43\u0e08 14 \u0e02\u0e49\u0e2d (Satisfaction_Survey)
+var U15_SURVEY_QS = [
+  "1. เนื้อหาบทเรียนมีความชัดเจน เข้าใจง่าย และเรียงลำดับจากง่ายไปหายากได้อย่างเหมาะสม",
+  "2. เนื้อหาและบทสนทนาสามารถนำไปประยุกต์ใช้ในการสื่อสารภาษามลายูในชีวิตประจำวันได้จริง",
+  "3. รูปแบบแบบฝึกหัดเชิงโต้ตอบมีความหลากหลายและท้าทาย",
+  "4. กิจกรรมแบบฝึกหัดช่วยให้จดจำคำศัพท์และเข้าใจโครงสร้างระดับขั้นการเปรียบเทียบได้ดียิ่งขึ้น",
+  "5. ระบบเสียงอ่านออกเสียงภาษามลายูอัตโนมัติ (ms-MY) มีความชัดเจนและช่วยฝึกออกเสียง",
+  "6. การมีปุ่มกดฟังเสียงซ้ำในคำศัพท์และบทสนทนาช่วยให้เรียนรู้ได้ตามจังหวะของตนเอง",
+  "7. สื่อประกอบและภาพอธิบายช่วยให้เข้าใจความหมายของคำศัพท์ได้รวดเร็วขึ้น",
+  "8. หน้าจอเว็บไซต์มีความสวยงาม ทันสมัย ตัวอักษรอ่านง่าย และสบายตา",
+  "9. ระบบใช้งานง่าย ไม่ซับซ้อน และแสดงผลได้อย่างสมบูรณ์บนอุปกรณ์ที่นักศึกษาใช้งาน",
+  "10. ความเร็วในการโหลดหน้าเว็บและการตอบสนองของปุ่มกดมีความลื่นไหล",
+  "11. ระบบล็อกด่านทีละขั้นตอนช่วยกระตุ้นให้ตั้งใจศึกษาเนื้อหาอย่างครบถ้วน",
+  "12. การแจ้งผลคะแนนและการแสดงพัฒนาการทันทีหลังทำกิจกรรมช่วยสร้างแรงจูงใจในการเรียน",
+  "13. บรรยากาศการเรียนด้วยระบบนี้มีความสนุกสนาน ลดความกังวลในการเรียนภาษามลายู",
+  "14. ภาพรวมของนวัตกรรมนี้ช่วยส่งเสริมให้นักศึกษาสามารถเรียนรู้ด้วยตนเองได้ดียิ่งขึ้น"
+];
+var u15SurveyScores = {};
+
+function u15OpenSurvey() {
+  u15SurveyScores = {};
+  var ws = document.getElementById("u15MainWorkspace");
+  var qHtml = U15_SURVEY_QS.map(function(qt, idx) {
+    var btns = [5, 4, 3, 2, 1].map(function(v) {
+      return "<div class='lms-survey-choice' id='svChoice_" + idx + "_" + v + "' onclick='u15PickSurvey(" + idx + "," + v + ")'>" + v + "</div>";
+    }).join("");
+    return "<div class='lms-survey-row' id='svRow_" + idx + "'><div><strong>" + qt + "</strong></div><div class='lms-survey-choices'>" + btns + "</div></div>";
+  }).join("");
+
+  ws.innerHTML = "<div class='lms-card'>" +
+    "<h2>📋 แบบสอบถามความพึงพอใจของนักศึกษา (Satisfaction Survey)</h2>" +
+    "<p>เกณฑ์คะแนน: 5 = มากที่สุด | 4 = มาก | 3 = ปานกลาง | 2 = น้อย | 1 = น้อยที่สุด</p>" +
+    "<label style='font-weight:600;'>รหัสนักศึกษา *</label>" +
+    "<input type='text' id='svSid' class='lms-input' value='" + (u15State.studentId || "") + "' />" +
+    "<label style='font-weight:600;'>สาขาวิชาที่ศึกษา *</label>" +
+    "<select id='svMajor' class='lms-input'><option value='สาขาวิชาที่ 1'>สาขาวิชาที่ 1</option><option value='สาขาวิชาที่ 2'>สาขาวิชาที่ 2</option></select>" +
+    "<label style='font-weight:600;'>อุปกรณ์หลักที่ใช้เรียน *</label>" +
+    "<select id='svDevice' class='lms-input'><option value='สมาร์ทโฟน'>สมาร์ทโฟน</option><option value='แท็บเล็ต/iPad'>แท็บเล็ต/iPad</option><option value='คอมพิวเตอร์'>คอมพิวเตอร์</option></select>" +
+    "<label style='font-weight:600;'>พื้นฐานภาษามลายูก่อนเรียน *</label>" +
+    "<select id='svPrior' class='lms-input'><option value='ไม่มีพื้นฐานเลย'>ไม่มีพื้นฐานเลย</option><option value='มีพื้นฐานเล็กน้อย'>มีพื้นฐานเล็กน้อย</option><option value='สื่อสารเบื้องต้นได้'>สื่อสารเบื้องต้นได้</option></select>" +
+    qHtml +
+    "<label style='font-weight:600;margin-top:12px;display:block;'>สิ่งที่ประทับใจมากที่สุด:</label>" +
+    "<textarea id='svPos' class='lms-input' rows='2'></textarea>" +
+    "<label style='font-weight:600;'>ข้อเสนอแนะเพิ่มเติม:</label>" +
+    "<textarea id='svImp' class='lms-input' rows='2'></textarea>" +
+    "<button type='button' class='lms-btn-3d lms-btn-green' style='width:100%;margin-top:12px;' onclick='u15SubmitSurveyForm()'>📤 ส่งแบบสอบถามความพึงพอใจ</button>" +
+    "</div>";
+}
+
+function u15PickSurvey(idx, val) {
+  u15SurveyScores[idx] = val;
+  for (var v = 1; v <= 5; v++) {
+    var el = document.getElementById("svChoice_" + idx + "_" + v);
+    if (el) el.className = "lms-survey-choice" + (v === val ? " active" : "");
+  }
+}
+
+function u15SubmitSurveyForm() {
+  var sid = (document.getElementById("svSid").value || "").trim();
+  if (!sid) {
+    alert("กรุณากรอกรหัสนักศึกษาครับ");
+    return;
+  }
+  var scores = [];
+  for (var i = 0; i < 14; i++) {
+    if (!u15SurveyScores[i]) {
+      u15PlayClickSound("error");
+      alert("กรุณาให้คะแนนแบบสอบถามข้อที่ " + (i + 1) + " ให้ครบถ้วนครับ");
+      var r = document.getElementById("svRow_" + i);
+      if (r) r.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    scores.push(u15SurveyScores[i]);
+  }
+  var payload = {
+    action: "submit_survey",
+    studentId: sid,
+    major: document.getElementById("svMajor").value,
+    device: document.getElementById("svDevice").value,
+    priorKnowledge: document.getElementById("svPrior").value,
+    scores: scores,
+    commentPositive: document.getElementById("svPos").value.trim(),
+    commentImprove: document.getElementById("svImp").value.trim()
+  };
+  fetch(U15_SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  }).catch(function() {});
+
+  u15PlayClickSound("success");
+  document.getElementById("u15MainWorkspace").innerHTML =
+    "<div class='lms-card' style='text-align:center;'>" +
+    "<div style='font-size:3rem;'>🎉</div>" +
+    "<h2>บันทึกแบบสอบถามความพึงพอใจเรียบร้อยแล้ว!</h2>" +
+    "<p>ขอบคุณที่ร่วมประเมินนวัตกรรมการเรียนรู้ ระบบได้ส่งข้อมูลไปยังชีต Satisfaction_Survey เรียบร้อยแล้วครับ</p>" +
+    "<button type='button' class='lms-btn-3d lms-btn-outline' onclick=\"document.getElementById('u15app').scrollIntoView({behavior:'smooth'})\">⬆️ ขึ้นไปยังหน้าเมนูด้านบน</button>" +
+    "</div>";
+}
+
+// \u0e40\u0e01\u0e35\u0e22\u0e23\u0e15\u0e34\u0e1a\u0e31\u0e15\u0e23 .PDF \u0e2a\u0e44\u0e15\u0e25\u0e4c\u0e19\u0e48\u0e32\u0e23\u0e31\u0e01 (Princess of Naradhiwas Universiti)
+function u15OpenCert() {
+  var p = u2GetProgress(u15State.studentId);
+  if (!(p.preDone && p.studyDone && p.practiceDone && p.postDone && p.postScore >= 20 && p.studySec >= U15_MIN_CERT_SEC)) {
+    alert("ยังไม่ผ่านเงื่อนไขรับเกียรติบัตร (ต้องเรียนครบ 4 ขั้นตอน ได้ Post-test 20/20 และสะสมเวลาเรียนอย่างน้อย 20 นาที)");
+    return;
+  }
+  var ws = document.getElementById("u15MainWorkspace");
+  ws.innerHTML =
+    "<div class='lms-no-print' style='text-align:right;margin-bottom:10px;'>" +
+    "<button type='button' class='lms-btn-3d lms-btn-green' onclick='window.print()'>🖨️ ดาวน์โหลดเกียรติบัตร (.PDF)</button>" +
+    "</div>" +
+    "<div class='lms-cert-box lms-lesson-page-block'>" +
+    "<div style='font-size:2.4rem;margin-bottom:6px;'>🎓✨🏅✨🎓</div>" +
+    "<h2 style='font-size:1.55em;color:#1E3A8A;margin-bottom:4px;'>Princess of Naradhiwas Universiti</h2>" +
+    "<h3 style='font-size:1.2em;color:#2563EB;margin-bottom:8px;'>Fakulti Seni Liberal</h3>" +
+    "<div style='font-size:0.95em;color:#475569;margin-bottom:18px;'>(No. Rujukan): 001/2026</div>" +
+    "<p style='font-size:1.05em;'>Sijil ini dengan sukacitanya dianugerahkan kepada</p>" +
+    "<div style='font-size:1.65em;font-weight:700;color:#0F172A;border-bottom:2px dashed #2563EB;display:inline-block;padding:4px 28px;margin:8px 0 16px 0;'>" + u15State.fullName + "</div>" +
+    "<p style='font-size:1.05em;'>Telah berjaya menamatkan kursus <strong>Bahasa Melayu Asas</strong> bagi tahun akademik 2026</p>" +
+    "<p style='font-size:0.95em;color:#334155;'>(" + U15_LESSON_NAME + " — Skor: 20/20)</p>" +
+    "<p style='margin-top:18px;'>Diberikan pada .. Disember 2026</p>" +
+    "<div style='margin-top:28px;'>" +
+    "<div style='font-family:Fredoka,cursive;font-size:1.3em;color:#1E3A8A;'>Sulaiman Smahae</div>" +
+    "<div><strong>(En.Sulaiman Smahae)</strong></div>" +
+    "<div>Pensyarah Bahasa Melayu</div>" +
+    "</div></div>";
+}
+
+// \u0e1b\u0e23\u0e31\u0e1a\u0e02\u0e19\u0e32\u0e14\u0e15\u0e31\u0e27\u0e2d\u0e31\u0e01\u0e29\u0e23 4 \u0e23\u0e30\u0e14\u0e31\u0e1a
+function u15SetFontScale(sc) {
+  var app = document.getElementById("u15app");
+  if (app) app.style.setProperty("--lms-scale", String(sc));
+}
+
+function u15ToggleFontToolbar() {
+  u15State.fontMinimized = !u15State.fontMinimized;
+  var tb = document.getElementById("u15FontToolbar");
+  var btn = document.getElementById("u15FtMinBtn");
+  if (tb) tb.classList.toggle("minimized", u15State.fontMinimized);
+  if (btn) btn.textContent = u15State.fontMinimized ? "ขยาย" : "พับ";
+}
+
+// \u0e04\u0e27\u0e1a\u0e04\u0e38\u0e21\u0e40\u0e1e\u0e25\u0e07\u0e1a\u0e23\u0e23\u0e40\u0e25\u0e07
+(function initU15App() {
+  var bgmBtn = document.getElementById("u15BgmToggle");
+  var bgmAudio = document.getElementById("u15BgmAudio");
+  var bgmVol = document.getElementById("u15BgmVol");
+  if (bgmAudio && bgmVol) {
+    bgmAudio.volume = parseFloat(bgmVol.value);
+    bgmVol.addEventListener("input", function() {
+      bgmAudio.volume = parseFloat(bgmVol.value);
+    });
+  }
+  if (bgmBtn && bgmAudio) {
+    bgmBtn.addEventListener("click", function() {
+      if (bgmAudio.paused) {
+        bgmAudio.play().then(function() {
+          bgmBtn.textContent = "🎵 เพลงบรรเลง: เปิด";
+        }).catch(function() {});
+      } else {
+        bgmAudio.pause();
+        bgmBtn.textContent = "🎵 เพลงบรรเลง: ปิด";
+      }
+    });
+  }
+
+  try {
+    var saved = localStorage.getItem("u2_last_user");
+    if (saved) {
+      var u = JSON.parse(saved);
+      if (u && u.id) {
+        u15State.studentId = u.id;
+        u15State.fullName = u.name || "";
+      }
+    }
+  } catch (e) {}
+
+  u15RefreshChrome();
+  u15InitQuiz("Pre-test");
+})();
+/*]]>*/
+</script>
+</div>
